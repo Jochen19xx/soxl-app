@@ -1,35 +1,35 @@
 {
-  "trading_day": "2026-11-27",
-  "created": "2026-11-30T05:58:52Z",
-  "close": 36.57,
-  "change_pct": 14.21,
-  "headline": "Kurzer Black-Friday-Handel: Chipwerte erholen sich kräftig",
+  "trading_day": "2026-11-30",
+  "created": "2026-12-01T05:59:10Z",
+  "close": 39.6,
+  "change_pct": 8.29,
+  "headline": "Speicherchips ziehen an: Micron plus 6,7 Prozent",
   "paragraphs": [
-    "SOXL ist am Freitag um 14,2 Prozent auf 36,57 Dollar gestiegen. Nach Thanksgiving wurde an der US-Börse nur bis 13 Uhr New Yorker Zeit gehandelt. Der Nasdaq-100 legte rund 2,7 Prozent zu, der S&P 500 rund 1,6 Prozent. Für den S&P 500 war es eine der besten Wochen seit Frühjahr 2025.",
-    "Nach den Verlusten am Dienstag und Mittwoch kauften Anleger Chipaktien wieder zu. Rückenwind kam aus China: Chinesische Chipaktien hatten den größten Tagesgewinn ihrer Geschichte, nachdem die Regierung weitere Maßnahmen gegen die lange Talfahrt am Aktienmarkt angedeutet hatte.",
-    "Unter den großen SOXL-Werten stieg Micron um 7,6 Prozent, Qualcomm um 6,3 Prozent und Intel um 5,4 Prozent. AMD gewann 4,6 Prozent, KLA 5,0 Prozent und Broadcom 3,8 Prozent. Nvidia legte nur 0,8 Prozent zu: Berichte, wonach für China gesperrte Nvidia-Chips in einem Rechenzentrum in Shanghai gefunden wurden, bremsten die Aktie.",
-    "Auch die Anthropic-Aktie stieg wieder deutlich über ihren Ausgabepreis von 83 Dollar."
+    "SOXL ist am Montag um 8,3 Prozent auf 39,60 Dollar gestiegen. Der Chip-Index legte 2,7 Prozent zu, der Nasdaq 1,5 Prozent und der S&P 500 0,7 Prozent. Der Dow Jones blieb fast unverändert.",
+    "Rückenwind kam aus Südkorea: Die Börse in Seoul sprang um 6,2 Prozent, weil Behörden und Banken einen Fonds zur Stützung des Aktienmarkts ausbauen. Der Speicherchip-Hersteller SK hynix verdoppelt zudem seine täglichen Aktienrückkäufe. Davon profitierten auch US-Speicherwerte, denn Micron bewegt sich oft im Gleichschritt mit SK hynix.",
+    "Micron gewann 6,7 Prozent, Broadcom 3,8 Prozent, KLA 3,6 Prozent und Intel 3,1 Prozent. Nvidia legte 1,4 Prozent zu. Qualcomm fiel dagegen um 4,8 Prozent; genannt wurden Gewinnmitnahmen und Vorsicht bei der Smartphone-Nachfrage, ein konkreter Anlass war nicht bekannt.",
+    "Der November war insgesamt schwach: Der Nasdaq verlor im Monat rund 3,8 Prozent, der S&P 500 rund 3,1 Prozent."
   ],
   "drivers": [
-    "Erholung nach den Verlusten unter der Woche",
-    "Rekordgewinn bei chinesischen Chipaktien",
-    "Micron plus 7,6 Prozent, Qualcomm plus 6,3 Prozent",
-    "Nvidia gebremst durch Bericht über Chips in Shanghai",
-    "Kurzer Handelstag nach Thanksgiving"
+    "Stützungsfonds für die Börse in Südkorea",
+    "SK hynix verdoppelt Aktienrückkäufe",
+    "Micron plus 6,7 Prozent, Broadcom plus 3,8 Prozent",
+    "Qualcomm minus 4,8 Prozent",
+    "Chip-Index plus 2,7 Prozent"
   ],
-  "outlook": "Diese Woche kommen wichtige US-Arbeitsmarktdaten, darunter am Dienstag (1. Dezember) die offenen Stellen. Die nächste Fed-Zinsentscheidung folgt am 9. Dezember, eine Erhöhung gilt als sehr wahrscheinlich.",
+  "outlook": "Diese Woche spricht Nvidia-Chef Jensen Huang am Donnerstag vor einem Senatsausschuss, am Freitag (4. Dezember) folgt der US-Arbeitsmarktbericht. Die Fed entscheidet am 9. Dezember, eine Zinserhöhung gilt als eingepreist.",
   "sources": [
     {
-      "title": "Stock Market Today, November 27, 2026: Stocks Close Higher in a Short Black Friday Session (Stock Titan)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026"
+      "title": "Why Micron Stock Is Gaining Today (Motley Fool)",
+      "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-is-gaining-today/"
     },
     {
-      "title": "US tech stocks rebound as chipmakers recover from sharp selloff (Anadolu Agency)",
-      "url": "https://www.aa.com.tr/en/economy/us-tech-stocks-rebound-as-chipmakers-recover-from-sharp-selloff/4140642"
+      "title": "Qualcomm Inc Stock (QCOM) Closed Down by 4.76% on Nov 30 (TradingKey)",
+      "url": "https://www.tradingkey.com/news/market-movers/262328327-market-movers-qcom-20261130"
     },
     {
-      "title": "Micron stock rises on Black Friday amid AI chip buying (StreetInsider)",
-      "url": "https://www.streetinsider.com/Investing/Micron+stock+rises+on+Black+Friday+amid+AI+chip+buying/27405816.html"
+      "title": "U.S. stocks rose on 11/30, with AI and storage chip stocks surging (KuCoin News)",
+      "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge"
     }
   ]
 }

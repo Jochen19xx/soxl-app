@@ -1,0 +1,35 @@
+{
+  "trading_day": "2026-11-30",
+  "created": "2026-12-01T05:59:10Z",
+  "close": 39.6,
+  "change_pct": 8.29,
+  "headline": "Speicherchips ziehen an: Micron plus 6,7 Prozent",
+  "paragraphs": [
+    "SOXL ist am Montag um 8,3 Prozent auf 39,60 Dollar gestiegen. Der Chip-Index legte 2,7 Prozent zu, der Nasdaq 1,5 Prozent und der S&P 500 0,7 Prozent. Der Dow Jones blieb fast unverändert.",
+    "Rückenwind kam aus Südkorea: Die Börse in Seoul sprang um 6,2 Prozent, weil Behörden und Banken einen Fonds zur Stützung des Aktienmarkts ausbauen. Der Speicherchip-Hersteller SK hynix verdoppelt zudem seine täglichen Aktienrückkäufe. Davon profitierten auch US-Speicherwerte, denn Micron bewegt sich oft im Gleichschritt mit SK hynix.",
+    "Micron gewann 6,7 Prozent, Broadcom 3,8 Prozent, KLA 3,6 Prozent und Intel 3,1 Prozent. Nvidia legte 1,4 Prozent zu. Qualcomm fiel dagegen um 4,8 Prozent; genannt wurden Gewinnmitnahmen und Vorsicht bei der Smartphone-Nachfrage, ein konkreter Anlass war nicht bekannt.",
+    "Der November war insgesamt schwach: Der Nasdaq verlor im Monat rund 3,8 Prozent, der S&P 500 rund 3,1 Prozent."
+  ],
+  "drivers": [
+    "Stützungsfonds für die Börse in Südkorea",
+    "SK hynix verdoppelt Aktienrückkäufe",
+    "Micron plus 6,7 Prozent, Broadcom plus 3,8 Prozent",
+    "Qualcomm minus 4,8 Prozent",
+    "Chip-Index plus 2,7 Prozent"
+  ],
+  "outlook": "Diese Woche spricht Nvidia-Chef Jensen Huang am Donnerstag vor einem Senatsausschuss, am Freitag (4. Dezember) folgt der US-Arbeitsmarktbericht. Die Fed entscheidet am 9. Dezember, eine Zinserhöhung gilt als eingepreist.",
+  "sources": [
+    {
+      "title": "Why Micron Stock Is Gaining Today (Motley Fool)",
+      "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-is-gaining-today/"
+    },
+    {
+      "title": "Qualcomm Inc Stock (QCOM) Closed Down by 4.76% on Nov 30 (TradingKey)",
+      "url": "https://www.tradingkey.com/news/market-movers/262328327-market-movers-qcom-20261130"
+    },
+    {
+      "title": "U.S. stocks rose on 11/30, with AI and storage chip stocks surging (KuCoin News)",
+      "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge"
+    }
+  ]
+}
