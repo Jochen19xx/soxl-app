@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-12-01T22:46:42+00:00",
+  "generated_utc": "2026-12-02T05:58:19+00:00",
   "trading_day": "2026-12-01",
   "soxl": {
     "symbol": "SOXL",
     "date": "2026-12-01",
     "open": 42.25,
-    "high": 46.39,
-    "low": 41.23,
+    "high": 46.4,
+    "low": 41.22,
     "close": 45.67,
     "prev_close": 39.6,
     "change_pct": 15.33,
-    "volume": 258817115,
+    "volume": 267731100,
     "last_10_closes": [
       49.07,
       49.26,
