@@ -1,5 +1,10 @@
 [
   {
+    "trading_day": "2026-12-01",
+    "headline": "Starker Dezember-Start: Chip-Index springt fast 5 Prozent",
+    "change_pct": 15.33
+  },
+  {
     "trading_day": "2026-11-30",
     "headline": "Speicherchips ziehen an: Micron plus 6,7 Prozent",
     "change_pct": 8.29
