@@ -1,0 +1,34 @@
+{
+  "trading_day": "2026-12-02",
+  "created": "2026-12-03T05:59:20Z",
+  "close": 42.1,
+  "change_pct": -7.82,
+  "headline": "Nvidia von US-Justiz als Zeuge vorgeladen, Chipwerte fallen",
+  "paragraphs": [
+    "SOXL ist am Mittwoch um 7,8 Prozent auf 42,10 Dollar gefallen. Der Chip-Index verlor 2,6 Prozent und beendete damit eine dreitägige Erholung. Der Nasdaq gab 0,5 Prozent nach, der S&P 500 blieb fast unverändert. Der Dow Jones stieg dagegen den siebten Tag in Folge, getragen von Gesundheits- und Finanzwerten.",
+    "Grund für die Schwäche war Nvidia. Das US-Justizministerium hat das Unternehmen als Zeugen in Ermittlungen zum Schmuggel von KI-Chips nach China vorgeladen. Nvidia erklärte, man arbeite mit den Behörden zusammen. Der US-Justizminister sagte später, Nvidia selbst sei kein Ziel der Ermittlungen. Die Aktie fiel trotzdem um 3,2 Prozent.",
+    "Auch andere große SOXL-Werte gaben nach: Analog Devices verlor 4,7 Prozent, Monolithic Power 3,8 Prozent, Texas Instruments 3,4 Prozent und Intel 3,3 Prozent. Qualcomm fiel um 2,4 Prozent, Micron um 1,7 Prozent und AMD um 1,3 Prozent. Broadcom hielt sich mit minus 0,4 Prozent am besten."
+  ],
+  "drivers": [
+    "Nvidia als Zeuge in Chip-Schmuggel-Ermittlungen vorgeladen",
+    "Justizminister: Nvidia kein Ziel der Ermittlungen",
+    "Chip-Index minus 2,6 Prozent",
+    "Analog Devices minus 4,7 Prozent",
+    "Dow Jones steigt den siebten Tag in Folge"
+  ],
+  "outlook": "Heute (3. Dezember) spricht Jensen Huang öffentlich vor dem Bankenausschuss des US-Senats, am Freitag folgt der US-Arbeitsmarktbericht. Die Fed entscheidet am 8. und 9. Dezember, eine Zinserhöhung gilt als sehr wahrscheinlich.",
+  "sources": [
+    {
+      "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+      "title": "Justice Department says Nvidia is not a target of any chip investigation, and the stock still fell 3% (The Inference)",
+      "url": "https://theinference.org/article/justice-department-says-nvidia-is-not-a-target-of-any-chip-investigation-and-the-stock-still-fell-3"
+    },
+    {
+      "title": "Nvidia Named in Export Probe, Dragging Down AI Stocks; Philadelphia Semiconductor Index Plunges 2.59% (BigGo Finance)",
+      "url": "https://finance.biggo.com/news/ca73474e-cfe9-4d97-a6df-acd18bd4c7ee"
+    }
+  ]
+}

@@ -1,38 +1,34 @@
 {
-  "trading_day": "2026-12-01",
-  "created": "2026-12-02T05:59:51Z",
-  "close": 45.67,
-  "change_pct": 15.33,
-  "headline": "Starker Dezember-Start: Chip-Index springt fast 5 Prozent",
+  "trading_day": "2026-12-02",
+  "created": "2026-12-03T05:59:20Z",
+  "close": 42.1,
+  "change_pct": -7.82,
+  "headline": "Nvidia von US-Justiz als Zeuge vorgeladen, Chipwerte fallen",
   "paragraphs": [
-    "SOXL ist am Dienstag um 15,3 Prozent auf 45,67 Dollar gestiegen. Der Chip-Index legte 4,7 Prozent zu, so stark wie lange nicht zum Start in einen Dezember. Der Nasdaq gewann 1,3 Prozent, der S&P 500 0,8 Prozent.",
-    "Mehrere Nachrichten halfen. Nvidia stellte auf seiner Entwicklerkonferenz in Washington viele Neuheiten vor, darunter Pläne mit TSMC, Micron, Texas Instruments und anderen, bis zu 500 Milliarden Dollar an KI-Technik in den USA zu bauen. Außerdem beruhigte Jensen Huang mit seiner Aussage vor dem Kongress, Nvidia habe die Exportregeln eingehalten. Nach dem schwächsten November für den Nasdaq seit 2008 griffen viele Anleger wieder zu.",
-    "AMD stieg um 8,4 Prozent, auch weil Waymo AMD-Chips für seine Robotaxis nutzen will. Monolithic Power legte 8,4 Prozent zu, Micron 6,0 Prozent, Intel 5,6 Prozent, Broadcom 5,4 Prozent und Analog Devices 5,2 Prozent. Nvidia gewann 2,7 Prozent, Qualcomm blieb unverändert."
+    "SOXL ist am Mittwoch um 7,8 Prozent auf 42,10 Dollar gefallen. Der Chip-Index verlor 2,6 Prozent und beendete damit eine dreitägige Erholung. Der Nasdaq gab 0,5 Prozent nach, der S&P 500 blieb fast unverändert. Der Dow Jones stieg dagegen den siebten Tag in Folge, getragen von Gesundheits- und Finanzwerten.",
+    "Grund für die Schwäche war Nvidia. Das US-Justizministerium hat das Unternehmen als Zeugen in Ermittlungen zum Schmuggel von KI-Chips nach China vorgeladen. Nvidia erklärte, man arbeite mit den Behörden zusammen. Der US-Justizminister sagte später, Nvidia selbst sei kein Ziel der Ermittlungen. Die Aktie fiel trotzdem um 3,2 Prozent.",
+    "Auch andere große SOXL-Werte gaben nach: Analog Devices verlor 4,7 Prozent, Monolithic Power 3,8 Prozent, Texas Instruments 3,4 Prozent und Intel 3,3 Prozent. Qualcomm fiel um 2,4 Prozent, Micron um 1,7 Prozent und AMD um 1,3 Prozent. Broadcom hielt sich mit minus 0,4 Prozent am besten."
   ],
   "drivers": [
-    "Nvidia-Konferenz mit großen US-Produktionsplänen",
-    "Huang: Exportregeln eingehalten",
-    "AMD plus 8,4 Prozent nach Waymo-Auftrag",
-    "Erholung nach schwachem November",
-    "Chip-Index plus 4,7 Prozent"
+    "Nvidia als Zeuge in Chip-Schmuggel-Ermittlungen vorgeladen",
+    "Justizminister: Nvidia kein Ziel der Ermittlungen",
+    "Chip-Index minus 2,6 Prozent",
+    "Analog Devices minus 4,7 Prozent",
+    "Dow Jones steigt den siebten Tag in Folge"
   ],
-  "outlook": "Am Donnerstag (3. Dezember) spricht Jensen Huang öffentlich vor einem Senatsausschuss, am Freitag kommt der US-Arbeitsmarktbericht. Die Fed entscheidet am 8. und 9. Dezember, eine Zinserhöhung gilt als sehr wahrscheinlich.",
+  "outlook": "Heute (3. Dezember) spricht Jensen Huang öffentlich vor dem Bankenausschuss des US-Senats, am Freitag folgt der US-Arbeitsmarktbericht. Die Fed entscheidet am 8. und 9. Dezember, eine Zinserhöhung gilt als sehr wahrscheinlich.",
   "sources": [
     {
-      "title": "Why is Advanced Micro Devices stock rallying today? (Investing.com)",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-rallying-today-93CH-5059084"
+      "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
     },
     {
-      "title": "AMD Had a Negative November but It's Up 8% Today (24/7 Wall St.)",
-      "url": "https://247wallst.com/investing/2026/12/01/amd-had-a-negative-november-but-its-up-8-today-can-the-buyers-get-amd-stock-to-600-this-year/"
+      "title": "Justice Department says Nvidia is not a target of any chip investigation, and the stock still fell 3% (The Inference)",
+      "url": "https://theinference.org/article/justice-department-says-nvidia-is-not-a-target-of-any-chip-investigation-and-the-stock-still-fell-3"
     },
     {
-      "title": "Nvidia's GTC Product Blitz Sends Chip Stocks Soaring; Philadelphia Semiconductor Index Jumps 4.71% (BigGo Finance)",
-      "url": "https://finance.biggo.com/news/8a7cf5d5-b30c-41e9-ac08-c971ab3cef0f"
-    },
-    {
-      "title": "Chip Stocks Open December With a 5% Surge (BigGo Finance)",
-      "url": "https://finance.biggo.com/news/a6170c31-7be4-4339-92cc-fa166a3c684e"
+      "title": "Nvidia Named in Export Probe, Dragging Down AI Stocks; Philadelphia Semiconductor Index Plunges 2.59% (BigGo Finance)",
+      "url": "https://finance.biggo.com/news/ca73474e-cfe9-4d97-a6df-acd18bd4c7ee"
     }
   ]
 }
