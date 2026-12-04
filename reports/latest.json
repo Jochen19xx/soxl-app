@@ -1,34 +1,35 @@
 {
-  "trading_day": "2026-12-02",
-  "created": "2026-12-03T05:59:20Z",
-  "close": 42.1,
-  "change_pct": -7.82,
-  "headline": "Nvidia von US-Justiz als Zeuge vorgeladen, Chipwerte fallen",
+  "trading_day": "2026-12-03",
+  "created": "2026-12-04T05:59:10Z",
+  "close": 47.62,
+  "change_pct": 13.11,
+  "headline": "Chip-Index wieder über 10.000 Punkten, Nvidia hinkt hinterher",
   "paragraphs": [
-    "SOXL ist am Mittwoch um 7,8 Prozent auf 42,10 Dollar gefallen. Der Chip-Index verlor 2,6 Prozent und beendete damit eine dreitägige Erholung. Der Nasdaq gab 0,5 Prozent nach, der S&P 500 blieb fast unverändert. Der Dow Jones stieg dagegen den siebten Tag in Folge, getragen von Gesundheits- und Finanzwerten.",
-    "Grund für die Schwäche war Nvidia. Das US-Justizministerium hat das Unternehmen als Zeugen in Ermittlungen zum Schmuggel von KI-Chips nach China vorgeladen. Nvidia erklärte, man arbeite mit den Behörden zusammen. Der US-Justizminister sagte später, Nvidia selbst sei kein Ziel der Ermittlungen. Die Aktie fiel trotzdem um 3,2 Prozent.",
-    "Auch andere große SOXL-Werte gaben nach: Analog Devices verlor 4,7 Prozent, Monolithic Power 3,8 Prozent, Texas Instruments 3,4 Prozent und Intel 3,3 Prozent. Qualcomm fiel um 2,4 Prozent, Micron um 1,7 Prozent und AMD um 1,3 Prozent. Broadcom hielt sich mit minus 0,4 Prozent am besten."
+    "SOXL ist am Donnerstag um 13,1 Prozent auf 47,62 Dollar gestiegen. Der Chip-Index legte 3,9 Prozent zu und schloss wieder über der Marke von 10.000 Punkten; fast alle 30 Werte im Index stiegen. Der Nasdaq gewann 0,3 Prozent, der S&P 500 blieb fast unverändert, der Dow Jones verlor 0,2 Prozent.",
+    "Einen klaren Auslöser für den Anstieg der Chipwerte nannten die Quellen nicht; nach den Verlusten vom Mittwoch griffen Anleger wieder zu. NXP stieg um 8,9 Prozent, AMD um 7,1 Prozent, Monolithic Power um 6,3 Prozent und Micron um 5,8 Prozent. Intel gewann 4,2 Prozent, Analog Devices 4,0 Prozent und Texas Instruments 3,4 Prozent.",
+    "Nvidia fiel dagegen leicht um 0,8 Prozent. Jensen Huang musste vor dem Bankenausschuss des US-Senats aussagen. Er räumte ein, dass Computer mit Nvidia-Chips nach China geschmuggelt wurden, und versprach strengere Kontrollen, etwa einen neuen Verantwortlichen für die Einhaltung der Regeln.",
+    "Außerdem brach Bitcoin um rund 10 Prozent ein, nachdem der US-Geheimdienst NSA zu besserem Schutz von Verschlüsselung geraten hatte."
   ],
   "drivers": [
-    "Nvidia als Zeuge in Chip-Schmuggel-Ermittlungen vorgeladen",
-    "Justizminister: Nvidia kein Ziel der Ermittlungen",
-    "Chip-Index minus 2,6 Prozent",
-    "Analog Devices minus 4,7 Prozent",
-    "Dow Jones steigt den siebten Tag in Folge"
+    "Chip-Index plus 3,9 Prozent, wieder über 10.000",
+    "NXP plus 8,9 Prozent, AMD plus 7,1 Prozent",
+    "Huang-Anhörung im Senat belastet Nvidia leicht",
+    "Bitcoin-Einbruch um rund 10 Prozent",
+    "Nasdaq leicht im Plus"
   ],
-  "outlook": "Heute (3. Dezember) spricht Jensen Huang öffentlich vor dem Bankenausschuss des US-Senats, am Freitag folgt der US-Arbeitsmarktbericht. Die Fed entscheidet am 8. und 9. Dezember, eine Zinserhöhung gilt als sehr wahrscheinlich.",
+  "outlook": "Heute (4. Dezember) kommt der US-Arbeitsmarktbericht für November. Die Fed entscheidet am 8. und 9. Dezember, eine Zinserhöhung gilt als sehr wahrscheinlich.",
   "sources": [
     {
-      "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink (Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+      "title": "US Stocks Diverge on Thursday as Chip Stocks Lead Market, Philadelphia Semiconductor Index Reclaims 10,000 (TradingKey)",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334017-chip-stocks-rally-sox-reclaims-10000-sandisk-and-anthropic-jump-tradingkey"
     },
     {
-      "title": "Justice Department says Nvidia is not a target of any chip investigation, and the stock still fell 3% (The Inference)",
-      "url": "https://theinference.org/article/justice-department-says-nvidia-is-not-a-target-of-any-chip-investigation-and-the-stock-still-fell-3"
+      "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
     },
     {
-      "title": "Nvidia Named in Export Probe, Dragging Down AI Stocks; Philadelphia Semiconductor Index Plunges 2.59% (BigGo Finance)",
-      "url": "https://finance.biggo.com/news/ca73474e-cfe9-4d97-a6df-acd18bd4c7ee"
+      "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing (24/7 Wall St.)",
+      "url": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/"
     }
   ]
 }
