@@ -1,0 +1,35 @@
+{
+  "trading_day": "2026-12-04",
+  "created": "2026-12-07T05:59:08Z",
+  "close": 38.2,
+  "change_pct": -19.78,
+  "headline": "Schwacher Arbeitsmarkt und Nvidia-Sorgen drücken Chipwerte",
+  "paragraphs": [
+    "SOXL ist am Freitag um 19,8 Prozent auf 38,20 Dollar gefallen. Ein großer Chip-Fonds verlor 6,6 Prozent, der Nasdaq 2,4 Prozent. Der breite Markt gab weniger nach.",
+    "Am Morgen kam der US-Arbeitsmarktbericht: Im November gingen unterm Strich 6.000 Stellen verloren, erwartet war ein Plus von rund 86.000. Auch die Vormonate wurden nach unten korrigiert. Das schürte Sorgen um die Wirtschaft.",
+    "Dazu kamen Berichte, dass Nvidia seinen Quartalsbericht nicht rechtzeitig bei der Börsenaufsicht einreichen kann. Nach Börsenschluss bestätigte Nvidia das: Wegen Schwächen bei internen Kontrollen, die bei der Untersuchung rund um Jensen Huang aufgefallen sind, braucht die Firma mehr Zeit. Frühere Zahlen seien aber nicht falsch gewesen. Die Aktie fiel um 7,8 Prozent.",
+    "Auch die anderen großen SOXL-Werte gaben deutlich nach: Monolithic Power minus 8,1 Prozent, AMD minus 8,0 Prozent, Broadcom minus 7,8 Prozent und Intel minus 7,2 Prozent. Micron hielt sich mit minus 4,5 Prozent noch am besten."
+  ],
+  "drivers": [
+    "US-Arbeitsmarkt: 6.000 Stellen weniger statt Zuwachs",
+    "Nvidia verschiebt Einreichung des Quartalsberichts",
+    "Nvidia minus 7,8 Prozent, AMD minus 8,0 Prozent",
+    "Broadcom minus 7,8 Prozent vor eigenen Zahlen",
+    "Nasdaq minus 2,4 Prozent"
+  ],
+  "outlook": "Am Mittwoch (9. Dezember) entscheidet die Fed über die Zinsen, eine Erhöhung gilt als nahezu sicher; am Abend legt Broadcom Quartalszahlen vor. Am Donnerstag (10. Dezember) folgen die US-Inflationsdaten.",
+  "sources": [
+    {
+      "title": "Stock Market Today, December 4, 2026: Nvidia Delays Its Quarterly Report (Stock Titan)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+    },
+    {
+      "title": "Nvidia, Oracle And Other Tech Stocks Fall Sharply Amid Poor Jobs Report (Forbes)",
+      "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/04/major-tech-stocks-tumble-amid-nvidia-filing-delay-and-poor-jobs-report/"
+    },
+    {
+      "title": "Weekly Market Report/4 December 2026 (Investomine)",
+      "url": "https://investomine.substack.com/p/weekly-market-report4-december-2026"
+    }
+  ]
+}

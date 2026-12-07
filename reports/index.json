@@ -1,5 +1,10 @@
 [
   {
+    "trading_day": "2026-12-04",
+    "headline": "Schwacher Arbeitsmarkt und Nvidia-Sorgen drücken Chipwerte",
+    "change_pct": -19.78
+  },
+  {
     "trading_day": "2026-12-03",
     "headline": "Chip-Index wieder über 10.000 Punkten, Nvidia hinkt hinterher",
     "change_pct": 13.11
