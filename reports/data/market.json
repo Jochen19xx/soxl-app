@@ -1,18 +1,17 @@
 {
-  "generated_utc": "2026-12-08T05:57:48+00:00",
-  "trading_day": "2026-12-07",
+  "generated_utc": "2026-12-08T15:38:40+00:00",
+  "trading_day": "2026-12-08",
   "soxl": {
     "symbol": "SOXL",
-    "date": "2026-12-07",
-    "open": 33.77,
-    "high": 34.25,
-    "low": 31.6,
-    "close": 33.36,
-    "prev_close": 38.2,
-    "change_pct": -12.67,
-    "volume": 224993600,
+    "date": "2026-12-08",
+    "open": 34.33,
+    "high": 34.89,
+    "low": 32.51,
+    "close": 32.65,
+    "prev_close": 33.36,
+    "change_pct": -2.13,
+    "volume": 98817150,
     "last_10_closes": [
-      43.21,
       32.6,
       32.02,
       36.57,
@@ -21,89 +20,90 @@
       42.1,
       47.62,
       38.2,
-      33.36
+      33.36,
+      32.65
     ]
   },
   "top10": [
     {
       "symbol": "AMD",
       "name": "ADVANCED MICRO DEVICES",
-      "weight": 6.4,
-      "close": 428.69,
-      "change_pct": -4.98,
-      "date": "2026-12-07"
+      "weight": 6,
+      "close": 417.8,
+      "change_pct": -2.54,
+      "date": "2026-12-08"
     },
     {
       "symbol": "AVGO",
       "name": "BROADCOM INC",
-      "weight": 5.7,
-      "close": 310.22,
-      "change_pct": -2.19,
-      "date": "2026-12-07"
+      "weight": 5.5,
+      "close": 308.56,
+      "change_pct": -0.54,
+      "date": "2026-12-08"
     },
     {
       "symbol": "MU",
       "name": "MICRON TECHNOLOGY INC",
-      "weight": 5.1,
-      "close": 678.12,
-      "change_pct": -6.73,
-      "date": "2026-12-07"
+      "weight": 4.6,
+      "close": 666.98,
+      "change_pct": -1.64,
+      "date": "2026-12-08"
     },
     {
       "symbol": "INTC",
       "name": "INTEL CORP",
-      "weight": 4.4,
-      "close": 55.64,
-      "change_pct": -4.91,
-      "date": "2026-12-07"
+      "weight": 4.1,
+      "close": 54.53,
+      "change_pct": -1.99,
+      "date": "2026-12-08"
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA CORP",
-      "weight": 4.2,
-      "close": 130.87,
-      "change_pct": -5.72,
-      "date": "2026-12-07"
+      "weight": 3.9,
+      "close": 130.74,
+      "change_pct": -0.1,
+      "date": "2026-12-08"
     },
     {
       "symbol": "TXN",
       "name": "TEXAS INSTRUMENTS INC",
-      "weight": 3.6,
-      "close": 274.31,
-      "change_pct": -2.79,
-      "date": "2026-12-07"
+      "weight": 3.5,
+      "close": 277.61,
+      "change_pct": 1.2,
+      "date": "2026-12-08"
     },
     {
       "symbol": "ADI",
       "name": "ANALOG DEVICES INC",
-      "weight": 3.2,
-      "close": 339.26,
-      "change_pct": -3.09,
-      "date": "2026-12-07"
-    },
-    {
-      "symbol": "QCOM",
-      "name": "QUALCOMM INC",
-      "weight": 3.2,
-      "close": 155.93,
-      "change_pct": -3.73,
-      "date": "2026-12-07"
+      "weight": 3.1,
+      "close": 342,
+      "change_pct": 0.81,
+      "date": "2026-12-08"
     },
     {
       "symbol": "NXPI",
       "name": "NXP SEMICONDUCTORS NV",
-      "weight": 3.1,
-      "close": 258.26,
-      "change_pct": -3.85,
-      "date": "2026-12-07"
+      "weight": 3,
+      "close": 257.14,
+      "change_pct": -0.43,
+      "date": "2026-12-08"
+    },
+    {
+      "symbol": "QCOM",
+      "name": "QUALCOMM INC",
+      "weight": 3,
+      "close": 156.03,
+      "change_pct": 0.06,
+      "date": "2026-12-08"
     },
     {
       "symbol": "MPWR",
       "name": "MONOLITHIC POWER SYSTEMS INC",
-      "weight": 2.9,
-      "close": 1307.28,
-      "change_pct": -2.42,
-      "date": "2026-12-07"
+      "weight": 2.8,
+      "close": 1299.33,
+      "change_pct": -0.61,
+      "date": "2026-12-08"
     }
   ]
 }
