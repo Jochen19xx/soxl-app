@@ -1,34 +1,33 @@
 {
-  "trading_day": "2026-12-07",
-  "created": "2026-12-08T05:58:22Z",
-  "close": 33.36,
-  "change_pct": -12.67,
-  "headline": "Nvidia-Berichtsverzögerung und Micron-Abstufung belasten Chipwerte",
+  "trading_day": "2026-12-08",
+  "created": "2026-12-09T05:58:22Z",
+  "close": 32.65,
+  "change_pct": -2.13,
+  "headline": "Software-Aktien steigen, Chipwerte bleiben vor der Fed schwach",
   "paragraphs": [
-    "SOXL ist am Montag um 12,7 Prozent auf 33,36 Dollar gefallen. Chipaktien verloren den zweiten Tag in Folge; ein großer Chip-Fonds gab rund 4 Prozent nach. Der Nasdaq-100 fiel um etwa 1,6 Prozent, der S&P 500 um knapp 1 Prozent.",
-    "Nvidia verlor 5,7 Prozent. Die Firma hatte am Freitagabend mitgeteilt, dass sich ihr Quartalsbericht wegen Schwächen bei internen Kontrollen verzögert. Zudem senkte die Bank Citigroup ihr Kursziel und verwies auf Fragen zur Unternehmensführung und mögliche Exportbeschränkungen.",
-    "Micron fiel um 6,7 Prozent. Die Analysefirma Bernstein stufte die Aktie herab, weil chinesische Cloud-Anbieter wegen strengerer Exportregeln weniger Speicherchips bestellen könnten. Auch AMD (minus 5,0 Prozent), Intel (minus 4,9 Prozent), NXP (minus 3,9 Prozent) und Qualcomm (minus 3,7 Prozent) gaben nach. Broadcom hielt sich mit minus 2,2 Prozent vor seinen Zahlen am Mittwoch besser.",
-    "Zusätzlich drückte Tesla auf die Stimmung: Die Aktie fiel um rund 10 Prozent, nachdem die Fusionsgespräche mit SpaceX gescheitert waren."
+    "SOXL hat am Dienstag 2,1 Prozent verloren und schloss bei 32,65 Dollar. Der breite Markt erholte sich dagegen: Der Dow Jones stieg um 0,6 Prozent, der S&P 500 um rund 0,5 Prozent und der Nasdaq um rund 0,8 Prozent. Getragen wurde das Plus vor allem von Software-Werten wie Microsoft, das rund 4 Prozent zulegte.",
+    "Chipaktien konnten frühe Gewinne nicht halten. Nvidia schloss nach vier Verlusttagen leicht im Minus (minus 0,8 Prozent). Belastend wirkten Berichte über eine Vereinbarung mit chinesischen Behörden und eine Aktionärsklage. AMD verlor 2,3 Prozent. Micron gab 1,9 Prozent nach, nachdem die Bank Stifel ihr Kursziel deutlich gesenkt hatte.",
+    "Andere große SOXL-Werte bewegten sich kaum: Broadcom stieg vor seinen Quartalszahlen um 0,6 Prozent, Texas Instruments um 0,7 Prozent und Qualcomm um 0,5 Prozent. NXP verlor 1,2 Prozent. Viele Anleger warteten auf die Zinsentscheidung der Fed, deren zweitägige Sitzung am Dienstag begann."
   ],
   "drivers": [
-    "Nvidia verschiebt Quartalsbericht, Aktie minus 5,7 Prozent",
-    "Bernstein stuft Micron herab, minus 6,7 Prozent",
-    "Zweiter Verlusttag in Folge für Chipwerte",
-    "Tesla minus 10 Prozent nach Ende der SpaceX-Gespräche"
+    "Software-Aktien führen Markterholung an",
+    "Nvidia leicht im Minus nach vier Verlusttagen",
+    "Stifel senkt Kursziel für Micron",
+    "Anleger warten auf Fed-Entscheidung"
   ],
-  "outlook": "Am Mittwoch (9. Dezember) entscheidet die Fed um 20 Uhr deutscher Zeit über die Zinsen, am Abend folgen die Zahlen von Broadcom. Am Donnerstag (10. Dezember) kommen die US-Inflationsdaten für November.",
+  "outlook": "Heute Abend (9. Dezember) entscheidet die Fed über die Zinsen, eine Erhöhung um 0,25 Prozentpunkte gilt als sehr wahrscheinlich; nach Börsenschluss legt Broadcom Quartalszahlen vor. Am Donnerstag folgen die US-Inflationsdaten für November.",
   "sources": [
     {
-      "title": "Stock Market Today, December 7, 2026: Tesla and SpaceX End Merger Talks (Stock Titan)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026"
+      "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
     },
     {
-      "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade (Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+      "title": "Stock Market Today, QQQ Rises 0.86% as Stocks Close Higher (Gotrade)",
+      "url": "https://heygotrade.com/en/news/stock-market-today-dec-8-2026-close"
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla stock sinks (Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+      "title": "Tech Leads Rebound Effort Ahead of Likely Fed Hike (Schwab)",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open"
     }
   ]
 }
