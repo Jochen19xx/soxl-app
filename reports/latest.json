@@ -1,33 +1,33 @@
 {
-  "trading_day": "2026-12-08",
-  "created": "2026-12-09T05:58:22Z",
-  "close": 32.65,
-  "change_pct": -2.13,
-  "headline": "Software-Aktien steigen, Chipwerte bleiben vor der Fed schwach",
+  "trading_day": "2026-12-09",
+  "created": "2026-12-10T05:58:32Z",
+  "close": 36.05,
+  "change_pct": 10.41,
+  "headline": "Fed erhöht Zinsen, Chipwerte steigen trotzdem – Micron plus 11 Prozent",
   "paragraphs": [
-    "SOXL hat am Dienstag 2,1 Prozent verloren und schloss bei 32,65 Dollar. Der breite Markt erholte sich dagegen: Der Dow Jones stieg um 0,6 Prozent, der S&P 500 um rund 0,5 Prozent und der Nasdaq um rund 0,8 Prozent. Getragen wurde das Plus vor allem von Software-Werten wie Microsoft, das rund 4 Prozent zulegte.",
-    "Chipaktien konnten frühe Gewinne nicht halten. Nvidia schloss nach vier Verlusttagen leicht im Minus (minus 0,8 Prozent). Belastend wirkten Berichte über eine Vereinbarung mit chinesischen Behörden und eine Aktionärsklage. AMD verlor 2,3 Prozent. Micron gab 1,9 Prozent nach, nachdem die Bank Stifel ihr Kursziel deutlich gesenkt hatte.",
-    "Andere große SOXL-Werte bewegten sich kaum: Broadcom stieg vor seinen Quartalszahlen um 0,6 Prozent, Texas Instruments um 0,7 Prozent und Qualcomm um 0,5 Prozent. NXP verlor 1,2 Prozent. Viele Anleger warteten auf die Zinsentscheidung der Fed, deren zweitägige Sitzung am Dienstag begann."
+    "SOXL ist am Mittwoch um 10,4 Prozent auf 36,05 Dollar gestiegen. Ein großer Chip-Fonds legte 3,0 Prozent zu. Der breite Markt blieb dagegen fast unverändert: Der Nasdaq stieg um 0,2 Prozent, S&P 500 und Dow Jones bewegten sich kaum.",
+    "Die US-Notenbank Fed hat wie erwartet den Leitzins um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent angehoben. Sie deutete außerdem zwei weitere Erhöhungen im Jahr 2027 an, weil die Inflation hoch bleibt. Die Chipwerte ließen sich davon nicht bremsen.",
+    "Am stärksten stieg Micron mit 11,1 Prozent. Als Grund wurde genannt, dass Beschränkungen für Aktienrückkäufe ausgelaufen sind. AMD und Monolithic Power legten je 4,5 Prozent zu, Intel 4,0 Prozent und Texas Instruments 3,0 Prozent. Nvidia gewann 2,3 Prozent, Broadcom vor seinen Quartalszahlen am Abend 1,4 Prozent."
   ],
   "drivers": [
-    "Software-Aktien führen Markterholung an",
-    "Nvidia leicht im Minus nach vier Verlusttagen",
-    "Stifel senkt Kursziel für Micron",
-    "Anleger warten auf Fed-Entscheidung"
+    "Fed erhöht Leitzins auf 4,00 bis 4,25 Prozent",
+    "Fed signalisiert zwei weitere Erhöhungen 2027",
+    "Micron plus 11,1 Prozent",
+    "Chip-Fonds plus 3 Prozent trotz Zinserhöhung"
   ],
-  "outlook": "Heute Abend (9. Dezember) entscheidet die Fed über die Zinsen, eine Erhöhung um 0,25 Prozentpunkte gilt als sehr wahrscheinlich; nach Börsenschluss legt Broadcom Quartalszahlen vor. Am Donnerstag folgen die US-Inflationsdaten für November.",
+  "outlook": "Heute (10. Dezember) kommen die US-Inflationsdaten für November, außerdem reagiert der Markt auf die Broadcom-Zahlen vom Vorabend. Nvidia muss seinen verspäteten Quartalsbericht in den nächsten Tagen nachreichen.",
   "sources": [
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus (Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+      "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes (Motley Fool)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
     },
     {
-      "title": "Stock Market Today, QQQ Rises 0.86% as Stocks Close Higher (Gotrade)",
-      "url": "https://heygotrade.com/en/news/stock-market-today-dec-8-2026-close"
+      "title": "Stock Market Today, December 9, 2026: Stocks Close Slightly Higher on the Day the Fed Raises Rates (Stock Titan)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
     },
     {
-      "title": "Tech Leads Rebound Effort Ahead of Likely Fed Hike (Schwab)",
-      "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+      "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027 (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
     }
   ]
 }
