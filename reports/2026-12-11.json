@@ -1,0 +1,33 @@
+{
+  "trading_day": "2026-12-11",
+  "created": "2026-12-14T05:58:34Z",
+  "close": 33.73,
+  "change_pct": 10.37,
+  "headline": "Chipwerte erholen sich, Broadcom springt fast 9 Prozent",
+  "paragraphs": [
+    "SOXL ist am Freitag um 10,4 Prozent auf 33,73 Dollar gestiegen. Der Chip-Index legte 4,2 Prozent zu und holte damit den größten Teil des Einbruchs vom Donnerstag wieder auf. Der Nasdaq stieg um 1,1 Prozent, der S&P 500 um 0,3 Prozent. Der Dow Jones gab dagegen 0,3 Prozent nach, weil Ölkonzerne stark fielen.",
+    "Nach dem breiten Ausverkauf am Vortag griffen Anleger bei Chipaktien wieder zu. Am stärksten stieg Broadcom mit 8,7 Prozent, nachdem die Firma kurz zuvor starke Zahlen mit kräftig wachsendem KI-Geschäft vorgelegt hatte. Micron gewann 6,6 Prozent, Monolithic Power 5,6 Prozent und Analog Devices 3,3 Prozent. AMD legte 3,2 Prozent zu. Nvidia hinkte mit plus 1,6 Prozent hinterher.",
+    "Der Ölpreis fiel um rund 6 Prozent auf etwa 77 Dollar je Barrel, den tiefsten Stand seit August. Grund waren Hoffnungen auf eine Entspannung im Nahen Osten. Auf Wochensicht verlor der Chip-Index trotz der Erholung 2,1 Prozent."
+  ],
+  "drivers": [
+    "Erholung nach dem Ausverkauf vom Donnerstag",
+    "Broadcom plus 8,7 Prozent nach starken Zahlen",
+    "Micron plus 6,6 Prozent",
+    "Ölpreis minus 6 Prozent dank Hoffnung auf Entspannung"
+  ],
+  "outlook": "Am Dienstag (15. Dezember) werden viele Anthropic-Aktien frei handelbar, am Mittwoch (16. Dezember) kommen US-Einzelhandelsumsätze und Einkaufsmanagerdaten. Am Donnerstag folgen Daten zum Arbeitsmarkt.",
+  "sources": [
+    {
+      "title": "Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6% (The Company Chronicle)",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+    },
+    {
+      "title": "Markets News, Dec. 11, 2026: S&P 500, Nasdaq Rise as Nvidia and Broadcom Lead Chip Stock Rebound (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html"
+    },
+    {
+      "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7% (Motley Fool)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+    }
+  ]
+}

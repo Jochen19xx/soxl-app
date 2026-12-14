@@ -1,34 +1,33 @@
 {
-  "trading_day": "2026-12-10",
-  "created": "2026-12-11T05:58:29Z",
-  "close": 30.56,
-  "change_pct": -15.23,
-  "headline": "Inflation und Zinssorgen: Breiter Ausverkauf, nur Broadcom im Plus",
+  "trading_day": "2026-12-11",
+  "created": "2026-12-14T05:58:34Z",
+  "close": 33.73,
+  "change_pct": 10.37,
+  "headline": "Chipwerte erholen sich, Broadcom springt fast 9 Prozent",
   "paragraphs": [
-    "SOXL ist am Donnerstag um 15,2 Prozent auf 30,56 Dollar gefallen. Der ganze Markt brach ein: Der S&P 500 verlor 2,9 Prozent, der Nasdaq 3,0 Prozent und der Dow Jones 3,1 Prozent oder fast 1.600 Punkte. Fast alle Aktien im S&P 500 fielen.",
-    "Auslöser waren die Inflationsdaten. Die Preise lagen im November 3,7 Prozent über dem Vorjahr, deutlich über dem Ziel der Fed. Zusammen mit der Zinserhöhung vom Vortag und den angekündigten weiteren Erhöhungen für 2027 wuchs die Sorge vor dauerhaft hohen Zinsen. Dazu kam die Nachricht, dass der Bau eines großen KI-Rechenzentrums für Anthropic in West Virginia vorerst gebremst wird.",
-    "Bei den Chipwerten fiel Intel um 7,4 Prozent, AMD um 6,9 Prozent, Qualcomm um 5,6 Prozent und Nvidia um 5,5 Prozent. Jensen Huang musste erneut vor einem Ausschuss des Kongresses aussagen. Einziger Gewinner unter den großen SOXL-Werten war Broadcom mit plus 2,0 Prozent: Die Firma hatte starke Zahlen vorgelegt, der Umsatz mit KI-Chips stieg auf 22,3 Milliarden Dollar."
+    "SOXL ist am Freitag um 10,4 Prozent auf 33,73 Dollar gestiegen. Der Chip-Index legte 4,2 Prozent zu und holte damit den größten Teil des Einbruchs vom Donnerstag wieder auf. Der Nasdaq stieg um 1,1 Prozent, der S&P 500 um 0,3 Prozent. Der Dow Jones gab dagegen 0,3 Prozent nach, weil Ölkonzerne stark fielen.",
+    "Nach dem breiten Ausverkauf am Vortag griffen Anleger bei Chipaktien wieder zu. Am stärksten stieg Broadcom mit 8,7 Prozent, nachdem die Firma kurz zuvor starke Zahlen mit kräftig wachsendem KI-Geschäft vorgelegt hatte. Micron gewann 6,6 Prozent, Monolithic Power 5,6 Prozent und Analog Devices 3,3 Prozent. AMD legte 3,2 Prozent zu. Nvidia hinkte mit plus 1,6 Prozent hinterher.",
+    "Der Ölpreis fiel um rund 6 Prozent auf etwa 77 Dollar je Barrel, den tiefsten Stand seit August. Grund waren Hoffnungen auf eine Entspannung im Nahen Osten. Auf Wochensicht verlor der Chip-Index trotz der Erholung 2,1 Prozent."
   ],
   "drivers": [
-    "Inflation im November bei 3,7 Prozent",
-    "Sorge vor weiteren Zinserhöhungen",
-    "Bau eines KI-Rechenzentrums für Anthropic gebremst",
-    "Intel minus 7,4 Prozent, AMD minus 6,9 Prozent",
-    "Broadcom plus 2,0 Prozent nach starken Zahlen"
+    "Erholung nach dem Ausverkauf vom Donnerstag",
+    "Broadcom plus 8,7 Prozent nach starken Zahlen",
+    "Micron plus 6,6 Prozent",
+    "Ölpreis minus 6 Prozent dank Hoffnung auf Entspannung"
   ],
-  "outlook": "Am Dienstag (15. Dezember) werden rund 303 Millionen Anthropic-Aktien frei handelbar, was KI-Werte bewegen könnte. Außerdem bleibt Nvidia nach dem nachgereichten Quartalsbericht und den Anhörungen im Kongress im Fokus.",
+  "outlook": "Am Dienstag (15. Dezember) werden viele Anthropic-Aktien frei handelbar, am Mittwoch (16. Dezember) kommen US-Einzelhandelsumsätze und Einkaufsmanagerdaten. Am Donnerstag folgen Daten zum Arbeitsmarkt.",
   "sources": [
     {
-      "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns (Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+      "title": "Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6% (The Company Chronicle)",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
     },
     {
-      "title": "THE CLOSING BELL: The S&P 500 sinks 2.9%, and the Dow drops 1,500 (The New Pulse / AP)",
-      "url": "https://www.thenewpulsefm.com/2026/12/10/19866/"
+      "title": "Markets News, Dec. 11, 2026: S&P 500, Nasdaq Rise as Nvidia and Broadcom Lead Chip Stock Rebound (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html"
     },
     {
-      "title": "U.S. stocks fell following inflation data and earnings reports from Nvidia and Broadcom (Oninvest)",
-      "url": "https://en.oninvest.com/article/u-s-stocks-fell-following-inflation-data-and-earnings-reports-from-nvidia-and-broadcom"
+      "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7% (Motley Fool)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
     }
   ]
 }
