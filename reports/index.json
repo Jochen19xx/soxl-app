@@ -1,5 +1,10 @@
 [
   {
+    "trading_day": "2026-12-14",
+    "headline": "Chipwerte fallen erneut, Nvidia auf tiefstem Stand seit Mai 2025",
+    "change_pct": -8.95
+  },
+  {
     "trading_day": "2026-12-11",
     "headline": "Chipwerte erholen sich, Broadcom springt fast 9 Prozent",
     "change_pct": 10.37

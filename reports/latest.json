@@ -1,33 +1,34 @@
 {
-  "trading_day": "2026-12-11",
-  "created": "2026-12-14T05:58:34Z",
-  "close": 33.73,
-  "change_pct": 10.37,
-  "headline": "Chipwerte erholen sich, Broadcom springt fast 9 Prozent",
+  "trading_day": "2026-12-14",
+  "created": "2026-12-15T05:58:18Z",
+  "close": 30.71,
+  "change_pct": -8.95,
+  "headline": "Chipwerte fallen erneut, Nvidia auf tiefstem Stand seit Mai 2025",
   "paragraphs": [
-    "SOXL ist am Freitag um 10,4 Prozent auf 33,73 Dollar gestiegen. Der Chip-Index legte 4,2 Prozent zu und holte damit den größten Teil des Einbruchs vom Donnerstag wieder auf. Der Nasdaq stieg um 1,1 Prozent, der S&P 500 um 0,3 Prozent. Der Dow Jones gab dagegen 0,3 Prozent nach, weil Ölkonzerne stark fielen.",
-    "Nach dem breiten Ausverkauf am Vortag griffen Anleger bei Chipaktien wieder zu. Am stärksten stieg Broadcom mit 8,7 Prozent, nachdem die Firma kurz zuvor starke Zahlen mit kräftig wachsendem KI-Geschäft vorgelegt hatte. Micron gewann 6,6 Prozent, Monolithic Power 5,6 Prozent und Analog Devices 3,3 Prozent. AMD legte 3,2 Prozent zu. Nvidia hinkte mit plus 1,6 Prozent hinterher.",
-    "Der Ölpreis fiel um rund 6 Prozent auf etwa 77 Dollar je Barrel, den tiefsten Stand seit August. Grund waren Hoffnungen auf eine Entspannung im Nahen Osten. Auf Wochensicht verlor der Chip-Index trotz der Erholung 2,1 Prozent."
+    "SOXL ist am Montag um 9,0 Prozent auf 30,71 Dollar gefallen. Der Chip-Index verlor 3,1 Prozent, nur 2 seiner 30 Werte stiegen. Der S&P 500 fiel um 1,2 Prozent unter die Marke von 7.000 Punkten, der Nasdaq ebenfalls um 1,2 Prozent und der Dow Jones um 1,0 Prozent.",
+    "Einen einzelnen Auslöser gab es nicht. Ein Fed-Vertreter sagte, weitere Zinserhöhungen seien nötig. Zudem wachsen die Zweifel an der Finanzierung großer KI-Rechenzentren. Der Dollar stieg auf den höchsten Stand seit 21 Monaten.",
+    "Nvidia verlor 3,1 Prozent und schloss so tief wie seit Mai 2025 nicht mehr. Die Bank of America senkte ihr Kursziel, außerdem warten Anleger auf Ergebnisse der Ermittlungen zu Exporten. Monolithic Power fiel um 5,4 Prozent, Intel um 5,1 Prozent und Texas Instruments ebenfalls um 5,1 Prozent. Qualcomm verlor 4,7 Prozent, NXP 4,5 Prozent. Broadcom hielt sich mit minus 0,8 Prozent am besten."
   ],
   "drivers": [
-    "Erholung nach dem Ausverkauf vom Donnerstag",
-    "Broadcom plus 8,7 Prozent nach starken Zahlen",
-    "Micron plus 6,6 Prozent",
-    "Ölpreis minus 6 Prozent dank Hoffnung auf Entspannung"
+    "Fed-Vertreter fordert weitere Zinserhöhungen",
+    "Zweifel an Finanzierung von KI-Rechenzentren",
+    "Nvidia minus 3,1 Prozent, tiefster Stand seit Mai 2025",
+    "Intel und Texas Instruments je minus 5,1 Prozent",
+    "Chip-Index minus 3,1 Prozent"
   ],
-  "outlook": "Am Dienstag (15. Dezember) werden viele Anthropic-Aktien frei handelbar, am Mittwoch (16. Dezember) kommen US-Einzelhandelsumsätze und Einkaufsmanagerdaten. Am Donnerstag folgen Daten zum Arbeitsmarkt.",
+  "outlook": "Heute (15. Dezember) werden bis zu 303 Millionen Anthropic-Aktien frei handelbar. Am Donnerstag (17. Dezember) legt Micron Quartalszahlen vor, zudem tagt die japanische Notenbank.",
   "sources": [
     {
-      "title": "Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6% (The Company Chronicle)",
-      "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+      "title": "US Stocks Plunge Across the Board: Dow Falls Nearly 500 Points, Philadelphia Semiconductor Index Tumbles Over 3% (BigGo Finance)",
+      "url": "https://finance.biggo.com/news/1ca601f1-bf00-41bb-9320-7fcea652e9e5"
     },
     {
-      "title": "Markets News, Dec. 11, 2026: S&P 500, Nasdaq Rise as Nvidia and Broadcom Lead Chip Stock Rebound (Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html"
+      "title": "Stock Market Today Dec. 14: Why Chip Stocks Fell Again (The Bay Area Brief)",
+      "url": "https://thebayareabrief.com/articles/stock-market-dec-14-2026-sp-500-nasdaq-fall-nvidia-intel-chip-selloff-bitcoin-10-year-yield-explained"
     },
     {
-      "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7% (Motley Fool)",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+      "title": "Texas Instruments Inc Stock (TXN) Moved Down on Dec 14: Key Drivers Unveiled (TradingKey)",
+      "url": "https://tradingkey.com/news/market-movers/262348262-market-movers-txn-20261214"
     }
   ]
 }
