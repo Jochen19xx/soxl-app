@@ -1,0 +1,37 @@
+{
+  "trading_day": "2026-12-15",
+  "created": "2026-12-17T05:58:20Z",
+  "close": 30.14,
+  "change_pct": -1.86,
+  "headline": "Heiße Erzeugerpreise und neues Nvidia-Tief drücken SOXL leicht",
+  "paragraphs": [
+    "SOXL hat am Dienstag rund 1,9 Prozent verloren und schloss bei 30,14 Dollar. Der Halbleiter-Index fiel nur um etwa 0,5 Prozent, die großen US-Indizes gaben dagegen deutlich nach: der S&P 500 um 1,3 Prozent, der Dow um 1,6 Prozent.",
+    "Auslöser waren die Erzeugerpreise für November. Die Kernrate stieg um 0,4 Prozent statt der erwarteten 0,2 Prozent. Dazu sagte der Chef der New Yorker Notenbank, John Williams, weitere Zinserhöhungen im nächsten Jahr seien sehr wahrscheinlich. Das schürte die Sorge vor einer Zinserhöhung schon im Januar.",
+    "Bei den großen Chipwerten war das Bild gemischt. Nvidia fiel um 3,6 Prozent auf 119,22 Dollar, den tiefsten Stand seit Mai 2025. AMD legte dagegen um 1,8 Prozent zu, Broadcom um 0,5 Prozent und Micron um 0,5 Prozent. So fiel der Rückgang im Chipsektor kleiner aus als am Vortag."
+  ],
+  "drivers": [
+    "Kern-Erzeugerpreise im November stärker gestiegen als erwartet",
+    "Fed-Vertreter Williams deutet weitere Zinserhöhungen an",
+    "Nvidia fällt auf den tiefsten Stand seit Mai 2025",
+    "AMD, Broadcom und Micron leicht im Plus"
+  ],
+  "outlook": "Am Mittwoch kommen die US-Einzelhandelsumsätze. Am Donnerstag folgen die Quartalszahlen von Micron und eine Senatsanhörung von Handelsminister Lutnick zu Exportregeln.",
+  "sources": [
+    {
+      "title": "Seoul Economic Daily: Dow Falls 1.6% on PPI Pressure; Nvidia Hits Year Low",
+      "url": "https://en.sedaily.com/world/2026/12/16/dow-falls-16-percent-on-ppi-pressure-nvidia-hits-year-low"
+    },
+    {
+      "title": "Yahoo Finance: Stock market today – Dow erases 2026 gains as Nvidia stock falls",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+    },
+    {
+      "title": "TechFlow: US Market Trends (December 15)",
+      "url": "https://www.techflowpost.com/en-US/article/36181/us-stocks-dec-15-indexes-fall-over-1pct-nvidia-18-month-low-oracle-beats"
+    },
+    {
+      "title": "Nacionale: Hot wholesale inflation and Nvidia's new 2026 low drag the Dow",
+      "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low"
+    }
+  ]
+}

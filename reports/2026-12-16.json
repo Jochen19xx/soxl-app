@@ -1,0 +1,34 @@
+{
+  "trading_day": "2026-12-16",
+  "created": "2026-12-17T05:58:20Z",
+  "close": 35.96,
+  "change_pct": 19.31,
+  "headline": "Chipwerte springen an: Micron-Apple-Deal und China-Hoffnung",
+  "paragraphs": [
+    "SOXL ist am Mittwoch um 19,3 Prozent auf 35,96 Dollar gestiegen. Der Halbleiter-Index legte rund 6 Prozent zu, der Nasdaq 1,5 Prozent und der S&P 500 1,2 Prozent.",
+    "Zwei Nachrichten trieben die Chipwerte an. Micron hat mit Apple einen Liefervertrag über 8,5 Milliarden Dollar für Speicherchips aus seinem Werk in Virginia abgeschlossen. Außerdem gab es Berichte, dass die USA nach einem Treffen von Trump und Xi mehr Chips nach China liefern wollen. Bestätigt ist das noch nicht.",
+    "Alle zehn größten SOXL-Werte stiegen. AMD gewann 9,3 Prozent, Monolithic Power 8,0 Prozent, Micron 7,9 Prozent und Qualcomm 7,7 Prozent. Texas Instruments legte 5,5 Prozent zu, Nvidia 3,4 Prozent und Broadcom 3,1 Prozent. Die Einzelhandelsumsätze für November blieben wie erwartet unverändert.",
+    "Gegenwind bleibt: Ein neues Verteidigungsgesetz enthält strengere Exportregeln für Chips nach China, und der Markt rechnet weiter mit einer Zinserhöhung im Januar."
+  ],
+  "drivers": [
+    "Micron schließt 8,5-Milliarden-Dollar-Vertrag mit Apple",
+    "Berichte über mehr Chip-Exporte nach China",
+    "Alle Top-10-Werte im Plus, AMD mit 9,3 Prozent vorn",
+    "Einzelhandelsumsätze im Rahmen der Erwartungen"
+  ],
+  "outlook": "Am Donnerstag legt Micron nach US-Börsenschluss seine Quartalszahlen vor, zudem spricht Handelsminister Lutnick vor dem Senat über Exportregeln. Am Freitag entscheidet die japanische Notenbank über ihren Zins.",
+  "sources": [
+    {
+      "title": "Seoul Economic Daily: Chip Stocks Rebound on Micron-Apple Deal, China Hopes",
+      "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+    },
+    {
+      "title": "The Motley Fool: Stock Market Today, Dec. 16 – Chipmakers Rally on U.S.-China Trade Hopes",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+    },
+    {
+      "title": "Yahoo Finance: Nvidia, Micron lead chip sector higher",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+    }
+  ]
+}

@@ -1,34 +1,34 @@
 {
-  "trading_day": "2026-12-14",
-  "created": "2026-12-15T05:58:18Z",
-  "close": 30.71,
-  "change_pct": -8.95,
-  "headline": "Chipwerte fallen erneut, Nvidia auf tiefstem Stand seit Mai 2025",
+  "trading_day": "2026-12-16",
+  "created": "2026-12-17T05:58:20Z",
+  "close": 35.96,
+  "change_pct": 19.31,
+  "headline": "Chipwerte springen an: Micron-Apple-Deal und China-Hoffnung",
   "paragraphs": [
-    "SOXL ist am Montag um 9,0 Prozent auf 30,71 Dollar gefallen. Der Chip-Index verlor 3,1 Prozent, nur 2 seiner 30 Werte stiegen. Der S&P 500 fiel um 1,2 Prozent unter die Marke von 7.000 Punkten, der Nasdaq ebenfalls um 1,2 Prozent und der Dow Jones um 1,0 Prozent.",
-    "Einen einzelnen Auslöser gab es nicht. Ein Fed-Vertreter sagte, weitere Zinserhöhungen seien nötig. Zudem wachsen die Zweifel an der Finanzierung großer KI-Rechenzentren. Der Dollar stieg auf den höchsten Stand seit 21 Monaten.",
-    "Nvidia verlor 3,1 Prozent und schloss so tief wie seit Mai 2025 nicht mehr. Die Bank of America senkte ihr Kursziel, außerdem warten Anleger auf Ergebnisse der Ermittlungen zu Exporten. Monolithic Power fiel um 5,4 Prozent, Intel um 5,1 Prozent und Texas Instruments ebenfalls um 5,1 Prozent. Qualcomm verlor 4,7 Prozent, NXP 4,5 Prozent. Broadcom hielt sich mit minus 0,8 Prozent am besten."
+    "SOXL ist am Mittwoch um 19,3 Prozent auf 35,96 Dollar gestiegen. Der Halbleiter-Index legte rund 6 Prozent zu, der Nasdaq 1,5 Prozent und der S&P 500 1,2 Prozent.",
+    "Zwei Nachrichten trieben die Chipwerte an. Micron hat mit Apple einen Liefervertrag über 8,5 Milliarden Dollar für Speicherchips aus seinem Werk in Virginia abgeschlossen. Außerdem gab es Berichte, dass die USA nach einem Treffen von Trump und Xi mehr Chips nach China liefern wollen. Bestätigt ist das noch nicht.",
+    "Alle zehn größten SOXL-Werte stiegen. AMD gewann 9,3 Prozent, Monolithic Power 8,0 Prozent, Micron 7,9 Prozent und Qualcomm 7,7 Prozent. Texas Instruments legte 5,5 Prozent zu, Nvidia 3,4 Prozent und Broadcom 3,1 Prozent. Die Einzelhandelsumsätze für November blieben wie erwartet unverändert.",
+    "Gegenwind bleibt: Ein neues Verteidigungsgesetz enthält strengere Exportregeln für Chips nach China, und der Markt rechnet weiter mit einer Zinserhöhung im Januar."
   ],
   "drivers": [
-    "Fed-Vertreter fordert weitere Zinserhöhungen",
-    "Zweifel an Finanzierung von KI-Rechenzentren",
-    "Nvidia minus 3,1 Prozent, tiefster Stand seit Mai 2025",
-    "Intel und Texas Instruments je minus 5,1 Prozent",
-    "Chip-Index minus 3,1 Prozent"
+    "Micron schließt 8,5-Milliarden-Dollar-Vertrag mit Apple",
+    "Berichte über mehr Chip-Exporte nach China",
+    "Alle Top-10-Werte im Plus, AMD mit 9,3 Prozent vorn",
+    "Einzelhandelsumsätze im Rahmen der Erwartungen"
   ],
-  "outlook": "Heute (15. Dezember) werden bis zu 303 Millionen Anthropic-Aktien frei handelbar. Am Donnerstag (17. Dezember) legt Micron Quartalszahlen vor, zudem tagt die japanische Notenbank.",
+  "outlook": "Am Donnerstag legt Micron nach US-Börsenschluss seine Quartalszahlen vor, zudem spricht Handelsminister Lutnick vor dem Senat über Exportregeln. Am Freitag entscheidet die japanische Notenbank über ihren Zins.",
   "sources": [
     {
-      "title": "US Stocks Plunge Across the Board: Dow Falls Nearly 500 Points, Philadelphia Semiconductor Index Tumbles Over 3% (BigGo Finance)",
-      "url": "https://finance.biggo.com/news/1ca601f1-bf00-41bb-9320-7fcea652e9e5"
+      "title": "Seoul Economic Daily: Chip Stocks Rebound on Micron-Apple Deal, China Hopes",
+      "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
     },
     {
-      "title": "Stock Market Today Dec. 14: Why Chip Stocks Fell Again (The Bay Area Brief)",
-      "url": "https://thebayareabrief.com/articles/stock-market-dec-14-2026-sp-500-nasdaq-fall-nvidia-intel-chip-selloff-bitcoin-10-year-yield-explained"
+      "title": "The Motley Fool: Stock Market Today, Dec. 16 – Chipmakers Rally on U.S.-China Trade Hopes",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
     },
     {
-      "title": "Texas Instruments Inc Stock (TXN) Moved Down on Dec 14: Key Drivers Unveiled (TradingKey)",
-      "url": "https://tradingkey.com/news/market-movers/262348262-market-movers-txn-20261214"
+      "title": "Yahoo Finance: Nvidia, Micron lead chip sector higher",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
     }
   ]
 }
