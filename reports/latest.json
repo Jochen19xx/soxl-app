@@ -1,34 +1,39 @@
 {
-  "trading_day": "2026-12-16",
-  "created": "2026-12-17T05:58:20Z",
-  "close": 35.96,
-  "change_pct": 19.31,
-  "headline": "Chipwerte springen an: Micron-Apple-Deal und China-Hoffnung",
+  "trading_day": "2026-12-17",
+  "created": "2026-12-18T05:58:45Z",
+  "close": 45.1,
+  "change_pct": 25.42,
+  "headline": "Großer Chip-Sprung: Lutnick entlastet Nvidia, SOXL steigt um 25 Prozent",
   "paragraphs": [
-    "SOXL ist am Mittwoch um 19,3 Prozent auf 35,96 Dollar gestiegen. Der Halbleiter-Index legte rund 6 Prozent zu, der Nasdaq 1,5 Prozent und der S&P 500 1,2 Prozent.",
-    "Zwei Nachrichten trieben die Chipwerte an. Micron hat mit Apple einen Liefervertrag über 8,5 Milliarden Dollar für Speicherchips aus seinem Werk in Virginia abgeschlossen. Außerdem gab es Berichte, dass die USA nach einem Treffen von Trump und Xi mehr Chips nach China liefern wollen. Bestätigt ist das noch nicht.",
-    "Alle zehn größten SOXL-Werte stiegen. AMD gewann 9,3 Prozent, Monolithic Power 8,0 Prozent, Micron 7,9 Prozent und Qualcomm 7,7 Prozent. Texas Instruments legte 5,5 Prozent zu, Nvidia 3,4 Prozent und Broadcom 3,1 Prozent. Die Einzelhandelsumsätze für November blieben wie erwartet unverändert.",
-    "Gegenwind bleibt: Ein neues Verteidigungsgesetz enthält strengere Exportregeln für Chips nach China, und der Markt rechnet weiter mit einer Zinserhöhung im Januar."
+    "SOXL ist am Donnerstag um 25,4 Prozent auf 45,10 Dollar gestiegen. Der Nasdaq legte 4,1 Prozent zu, der S&P 500 3,2 Prozent. Es war einer der stärksten Tage für Chipwerte seit Wochen.",
+    "Wichtigster Grund war die Anhörung von Handelsminister Howard Lutnick im Senat. Er sagte, es sei unwahrscheinlich, dass Nvidia-Chips direkt an einen Käufer in Singapur gingen, und Nvidia-Chef Jensen Huang habe die nationale Sicherheit nicht gefährdet. Dazu kamen Berichte, dass Anthropic 17 Milliarden Dollar leihen will, um Nvidia-Chips zu kaufen. Auch die Erstanträge auf Arbeitslosenhilfe fielen niedriger aus als erwartet.",
+    "Alle zehn größten SOXL-Werte stiegen kräftig. Nvidia gewann 11,8 Prozent, AMD 11,6 Prozent und Monolithic Power 11,4 Prozent. Intel legte 9,2 Prozent zu, Broadcom 7,9 Prozent und Micron 7,2 Prozent.",
+    "Nach Börsenschluss legte Micron Rekordzahlen vor: Umsatz und Gewinn lagen über den Erwartungen, auch der Ausblick. Trotzdem fiel die Aktie nachbörslich um rund 5 Prozent, weil viel Gutes schon im Kurs steckte."
   ],
   "drivers": [
-    "Micron schließt 8,5-Milliarden-Dollar-Vertrag mit Apple",
-    "Berichte über mehr Chip-Exporte nach China",
-    "Alle Top-10-Werte im Plus, AMD mit 9,3 Prozent vorn",
-    "Einzelhandelsumsätze im Rahmen der Erwartungen"
+    "Lutnick sieht keine Gefahr durch Nvidia-Chef Huang",
+    "Bericht: Anthropic will 17 Milliarden Dollar für Nvidia-Chips leihen",
+    "Alle Top-10-Werte deutlich im Plus",
+    "Weniger Anträge auf Arbeitslosenhilfe als erwartet",
+    "Micron: Rekordquartal, aber nachbörslich im Minus"
   ],
-  "outlook": "Am Donnerstag legt Micron nach US-Börsenschluss seine Quartalszahlen vor, zudem spricht Handelsminister Lutnick vor dem Senat über Exportregeln. Am Freitag entscheidet die japanische Notenbank über ihren Zins.",
+  "outlook": "Am Freitag verfallen viele Optionen und Terminkontrakte gleichzeitig, was zu stärkeren Schwankungen führen kann. Danach folgt eine verkürzte Handelswoche wegen Weihnachten.",
   "sources": [
     {
-      "title": "Seoul Economic Daily: Chip Stocks Rebound on Micron-Apple Deal, China Hopes",
-      "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq"
+      "title": "The Motley Fool: Stock Market Today, Dec. 17 – Nvidia Jumps on Renewed AI-Chip Demand",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
     },
     {
-      "title": "The Motley Fool: Stock Market Today, Dec. 16 – Chipmakers Rally on U.S.-China Trade Hopes",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+      "title": "Nacionale: Nvidia jumps 10%+ after Lutnick hearing",
+      "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally"
     },
     {
-      "title": "Yahoo Finance: Nvidia, Micron lead chip sector higher",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+      "title": "Yahoo Finance: Micron shares slip 5% despite record quarter, strong outlook",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-slip-5-despite-214425369.html"
+    },
+    {
+      "title": "Yahoo Finance: Nasdaq soars 4% as Nvidia leads tech rally",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     }
   ]
 }
