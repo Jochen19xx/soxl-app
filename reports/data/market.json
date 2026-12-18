@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T05:57:59+00:00",
+  "generated_utc": "2026-12-18T10:37:55+00:00",
   "trading_day": "2026-12-17",
   "soxl": {
     "symbol": "SOXL",
@@ -26,19 +26,19 @@
   },
   "top10": [
     {
+      "symbol": "AMD",
+      "name": "ADVANCED MICRO DEVICES",
+      "weight": 4.9,
+      "close": 507.18,
+      "change_pct": 11.6,
+      "date": "2026-12-17"
+    },
+    {
       "symbol": "AVGO",
       "name": "BROADCOM INC",
       "weight": 4.8,
       "close": 389.05,
       "change_pct": 7.87,
-      "date": "2026-12-17"
-    },
-    {
-      "symbol": "AMD",
-      "name": "ADVANCED MICRO DEVICES",
-      "weight": 4.7,
-      "close": 507.18,
-      "change_pct": 11.6,
       "date": "2026-12-17"
     },
     {
@@ -52,7 +52,7 @@
     {
       "symbol": "INTC",
       "name": "INTEL CORP",
-      "weight": 2.9,
+      "weight": 3,
       "close": 58.59,
       "change_pct": 9.21,
       "date": "2026-12-17"
@@ -60,7 +60,7 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA CORP",
-      "weight": 2.7,
+      "weight": 2.8,
       "close": 137.77,
       "change_pct": 11.75,
       "date": "2026-12-17"
@@ -68,7 +68,7 @@
     {
       "symbol": "TXN",
       "name": "TEXAS INSTRUMENTS INC",
-      "weight": 2.6,
+      "weight": 2.5,
       "close": 290.88,
       "change_pct": 6.45,
       "date": "2026-12-17"
@@ -82,17 +82,9 @@
       "date": "2026-12-17"
     },
     {
-      "symbol": "QCOM",
-      "name": "QUALCOMM INC",
-      "weight": 2.3,
-      "close": 168.01,
-      "change_pct": 6.87,
-      "date": "2026-12-17"
-    },
-    {
       "symbol": "MPWR",
       "name": "MONOLITHIC POWER SYSTEMS INC",
-      "weight": 2.2,
+      "weight": 2.3,
       "close": 1539.97,
       "change_pct": 11.38,
       "date": "2026-12-17"
@@ -103,6 +95,14 @@
       "weight": 2.2,
       "close": 272.76,
       "change_pct": 7.96,
+      "date": "2026-12-17"
+    },
+    {
+      "symbol": "QCOM",
+      "name": "QUALCOMM INC",
+      "weight": 2.2,
+      "close": 168.01,
+      "change_pct": 6.87,
       "date": "2026-12-17"
     }
   ]
