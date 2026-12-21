@@ -1,39 +1,33 @@
 {
-  "trading_day": "2026-12-17",
-  "created": "2026-12-18T05:58:45Z",
-  "close": 45.1,
-  "change_pct": 25.42,
-  "headline": "Großer Chip-Sprung: Lutnick entlastet Nvidia, SOXL steigt um 25 Prozent",
+  "trading_day": "2026-12-18",
+  "created": "2026-12-21T05:58:28Z",
+  "close": 45.27,
+  "change_pct": 0.38,
+  "headline": "Ruhiger Freitag: Micron fällt, Nvidia hält SOXL im Plus",
   "paragraphs": [
-    "SOXL ist am Donnerstag um 25,4 Prozent auf 45,10 Dollar gestiegen. Der Nasdaq legte 4,1 Prozent zu, der S&P 500 3,2 Prozent. Es war einer der stärksten Tage für Chipwerte seit Wochen.",
-    "Wichtigster Grund war die Anhörung von Handelsminister Howard Lutnick im Senat. Er sagte, es sei unwahrscheinlich, dass Nvidia-Chips direkt an einen Käufer in Singapur gingen, und Nvidia-Chef Jensen Huang habe die nationale Sicherheit nicht gefährdet. Dazu kamen Berichte, dass Anthropic 17 Milliarden Dollar leihen will, um Nvidia-Chips zu kaufen. Auch die Erstanträge auf Arbeitslosenhilfe fielen niedriger aus als erwartet.",
-    "Alle zehn größten SOXL-Werte stiegen kräftig. Nvidia gewann 11,8 Prozent, AMD 11,6 Prozent und Monolithic Power 11,4 Prozent. Intel legte 9,2 Prozent zu, Broadcom 7,9 Prozent und Micron 7,2 Prozent.",
-    "Nach Börsenschluss legte Micron Rekordzahlen vor: Umsatz und Gewinn lagen über den Erwartungen, auch der Ausblick. Trotzdem fiel die Aktie nachbörslich um rund 5 Prozent, weil viel Gutes schon im Kurs steckte."
+    "Nach zwei sehr starken Tagen hat sich SOXL am Freitag kaum bewegt: Plus 0,4 Prozent auf 45,27 Dollar. Der Halbleiter-Index stieg nur um 0,1 Prozent. Der breite Markt legte dagegen weiter zu, der S&P 500 um 1,5 Prozent und der Nasdaq um 1,9 Prozent.",
+    "Bremse war Micron. Die Aktie fiel um 6,2 Prozent, obwohl die Firma am Vorabend Rekordzahlen gemeldet hatte. Der Vorsprung vor den Erwartungen war kleiner als in früheren Quartalen, und vorsichtige Aussagen zu Speicherchips für Verbraucher drückten auch andere Speicherwerte.",
+    "Die übrigen großen Chipwerte hielten sich besser. Texas Instruments gewann 3,1 Prozent, Nvidia 2,5 Prozent, Analog Devices 1,2 Prozent und AMD 1,1 Prozent. Nvidia stieg trotz einer erweiterten Sperrliste des US-Handelsministeriums. Am Freitag liefen außerdem viele Optionen aus, und Indizes wurden neu zusammengesetzt, was für viel Handel sorgte."
   ],
   "drivers": [
-    "Lutnick sieht keine Gefahr durch Nvidia-Chef Huang",
-    "Bericht: Anthropic will 17 Milliarden Dollar für Nvidia-Chips leihen",
-    "Alle Top-10-Werte deutlich im Plus",
-    "Weniger Anträge auf Arbeitslosenhilfe als erwartet",
-    "Micron: Rekordquartal, aber nachbörslich im Minus"
+    "Micron fällt trotz Rekordzahlen um 6,2 Prozent",
+    "Nvidia, Texas Instruments und AMD im Plus",
+    "Großer Verfallstag für Optionen und Index-Umstellungen",
+    "Verbraucherstimmung besser als erwartet"
   ],
-  "outlook": "Am Freitag verfallen viele Optionen und Terminkontrakte gleichzeitig, was zu stärkeren Schwankungen führen kann. Danach folgt eine verkürzte Handelswoche wegen Weihnachten.",
+  "outlook": "In der verkürzten Weihnachtswoche kommen am Dienstag das Verbrauchervertrauen und am Mittwoch die PCE-Inflationsdaten für November. Am Donnerstag schließt die Börse früher, am Freitag bleibt sie geschlossen.",
   "sources": [
     {
-      "title": "The Motley Fool: Stock Market Today, Dec. 17 – Nvidia Jumps on Renewed AI-Chip Demand",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+      "title": "The Closing Print: Post-Market & Weekly Summary, 18.12.2026",
+      "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-18/"
     },
     {
-      "title": "Nacionale: Nvidia jumps 10%+ after Lutnick hearing",
-      "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally"
+      "title": "The Wall Street Republic: Anthropic surges on Nasdaq-100 debut, Micron falls 6.22%",
+      "url": "https://thewallstreetrepublic.substack.com/p/anthropic-surges-1278-on-its-nasdaq"
     },
     {
-      "title": "Yahoo Finance: Micron shares slip 5% despite record quarter, strong outlook",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-slip-5-despite-214425369.html"
-    },
-    {
-      "title": "Yahoo Finance: Nasdaq soars 4% as Nvidia leads tech rally",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+      "title": "MLQ: US futures slip as Micron falls 5% on quad-witching day",
+      "url": "https://mlq.ai/news/us-futures-slip-as-micron-falls-5-and-nike-drops-on-quad-witching-day/"
     }
   ]
 }
