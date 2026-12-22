@@ -1,0 +1,33 @@
+{
+  "trading_day": "2026-12-21",
+  "created": "2026-12-22T05:58:33Z",
+  "close": 44.24,
+  "change_pct": -2.28,
+  "headline": "Neues Exportgesetz belastet Chipwerte, SOXL gibt nach",
+  "paragraphs": [
+    "SOXL hat am Montag 2,3 Prozent verloren und schloss bei 44,24 Dollar. Der breite Markt stieg dagegen den vierten Tag in Folge, getragen von großen Tech-Konzernen wie Alphabet, Meta und Microsoft.",
+    "Der Chipsektor litt unter einem neuen Gesetz zu Chip-Exporten. Nach dem Senat stimmte am Montag auch das Repräsentantenhaus einstimmig zu, jetzt fehlt nur noch die Unterschrift von Präsident Trump. Das Gesetz soll den Export moderner Chips strenger überwachen, Schmuggel verhindern und Verbündete wie Japan und die Niederlande drängen, weniger Anlagen zur Chipherstellung nach China zu verkaufen.",
+    "Besonders traf das Hersteller solcher Anlagen: KLA fiel um 3,8 Prozent. AMD verlor 1,5 Prozent und Micron 0,8 Prozent, nachdem der Analysedienst Argus sein Kursziel gesenkt hatte. Broadcom stemmte sich mit einem Plus von 2,2 Prozent dagegen, Nvidia blieb mit plus 0,2 Prozent fast unverändert."
+  ],
+  "drivers": [
+    "Kongress beschließt strengere Regeln für Chip-Exporte",
+    "Hersteller von Chip-Anlagen wie KLA unter Druck",
+    "Kursziel-Senkung für Micron",
+    "Broadcom mit Gewinnen gegen den Trend"
+  ],
+  "outlook": "Am Mittwoch kommen die PCE-Inflationsdaten für November. Am Donnerstag schließt die Börse früher, am Freitag bleibt sie wegen Weihnachten geschlossen.",
+  "sources": [
+    {
+      "title": "Kitco/Reuters: Wall Street rises as megacaps extend rally, offset chip weakness",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/wall-street-rises-megacaps-extend-rally-offset-chip-weakness"
+    },
+    {
+      "title": "Investing.com: Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports",
+      "url": "https://investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394"
+    },
+    {
+      "title": "The Closing Print: Wochenvorschau mit Terminen der Weihnachtswoche",
+      "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-18/"
+    }
+  ]
+}
