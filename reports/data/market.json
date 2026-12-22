@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T05:57:53+00:00",
+  "generated_utc": "2026-12-22T11:44:26+00:00",
   "trading_day": "2026-12-21",
   "soxl": {
     "symbol": "SOXL",
@@ -26,19 +26,19 @@
   },
   "top10": [
     {
+      "symbol": "AVGO",
+      "name": "BROADCOM INC",
+      "weight": 4.6,
+      "close": 399.79,
+      "change_pct": 2.24,
+      "date": "2026-12-21"
+    },
+    {
       "symbol": "AMD",
       "name": "ADVANCED MICRO DEVICES",
       "weight": 4.4,
       "close": 504.94,
       "change_pct": -1.54,
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "AVGO",
-      "name": "BROADCOM INC",
-      "weight": 4.4,
-      "close": 399.79,
-      "change_pct": 2.24,
       "date": "2026-12-21"
     },
     {
@@ -52,7 +52,7 @@
     {
       "symbol": "INTC",
       "name": "INTEL CORP",
-      "weight": 3.6,
+      "weight": 3.7,
       "close": 59.2,
       "change_pct": 0.68,
       "date": "2026-12-21"
@@ -76,9 +76,17 @@
     {
       "symbol": "MPWR",
       "name": "MONOLITHIC POWER SYSTEMS INC",
-      "weight": 2.1,
+      "weight": 2.2,
       "close": 1532.54,
       "change_pct": -0.33,
+      "date": "2026-12-21"
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP SEMICONDUCTORS NV",
+      "weight": 2,
+      "close": 272.35,
+      "change_pct": -0.45,
       "date": "2026-12-21"
     },
     {
@@ -95,14 +103,6 @@
       "weight": 1.9,
       "close": 147.04,
       "change_pct": -3.78,
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP SEMICONDUCTORS NV",
-      "weight": 1.9,
-      "close": 272.35,
-      "change_pct": -0.45,
       "date": "2026-12-21"
     }
   ]
