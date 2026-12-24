@@ -1,0 +1,33 @@
+{
+  "trading_day": "2026-12-22",
+  "created": "2026-12-24T05:59:06Z",
+  "close": 38.15,
+  "change_pct": -13.77,
+  "headline": "Exportgesetz und Nvidia-Herabstufung lösen Chip-Ausverkauf aus",
+  "paragraphs": [
+    "SOXL ist am Dienstag um 13,8 Prozent auf 38,15 Dollar gefallen. Der Halbleiter-Index verlor 4,6 Prozent und beendete damit eine viertägige Erholung des Marktes. Der Nasdaq gab 1,1 Prozent nach, der S&P 500 0,4 Prozent.",
+    "Hauptgrund war das neue Gesetz zu Chip-Exporten, das der Kongress an Präsident Trump geschickt hat. Es würde den Verkauf der stärksten KI-Chips nach China verbieten und auch manche Maschinen zur Chipherstellung betreffen. China drohte mit Gegenmaßnahmen. Dazu senkte die Ratingagentur S&P die Bonitätsnote von Nvidia auf AA- mit negativem Ausblick, wegen Schwächen bei internen Kontrollen.",
+    "Unter den größten SOXL-Werten fiel Marvell um 7,6 Prozent, AMD um 5,8 Prozent und Nvidia um 4,6 Prozent. Micron verlor 3,3 Prozent, Broadcom 2,7 Prozent. Noch stärker traf es Anbieter von Chip-Design-Software wie Cadence mit fast 14 Prozent Minus."
+  ],
+  "drivers": [
+    "Kongress schickt strengeres Chip-Exportgesetz an Trump",
+    "China droht mit Gegenmaßnahmen",
+    "S&P senkt Nvidias Bonitätsnote",
+    "Halbleiter-Index fällt um 4,6 Prozent"
+  ],
+  "outlook": "Am Mittwoch kommen die PCE-Inflationsdaten für November und die endgültigen Zahlen zum Wirtschaftswachstum im dritten Quartal. Am Donnerstag schließt die Börse früher, am Freitag bleibt sie wegen Weihnachten geschlossen.",
+  "sources": [
+    {
+      "title": "Stock Titan: Stock Market Today, December 22, 2026 – Congress Passes a Bill to Restrict AI Chip Sales to China",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+      "title": "The Company Chronicle: A 4.6% chip selloff snapped the four-day rally",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+    },
+    {
+      "title": "The Motley Fool: Stock Market Today, Dec. 22 – Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/"
+    }
+  ]
+}
