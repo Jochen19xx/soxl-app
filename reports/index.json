@@ -1,5 +1,10 @@
 [
   {
+    "trading_day": "2026-12-24",
+    "headline": "Heiligabend: Markt steigt, Chipwerte geben nach",
+    "change_pct": -3.2
+  },
+  {
     "trading_day": "2026-12-23",
     "headline": "Chipwerte erholen sich, USA und China verlängern Handelsfrieden",
     "change_pct": 4.98

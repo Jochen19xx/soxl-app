@@ -1,0 +1,29 @@
+{
+  "trading_day": "2026-12-24",
+  "created": "2026-12-25T05:58:52Z",
+  "close": 38.77,
+  "change_pct": -3.2,
+  "headline": "Heiligabend: Markt steigt, Chipwerte geben nach",
+  "paragraphs": [
+    "SOXL hat am Donnerstag 3,2 Prozent verloren und schloss bei 38,77 Dollar. An Heiligabend wurde nur bis 13 Uhr New Yorker Zeit gehandelt. Der breite Markt stieg trotzdem: Der Dow legte 0,9 Prozent zu und schloss über 50.000 Punkten, der S&P 500 gewann 0,7 Prozent. Der Halbleiter-Index fiel dagegen um 0,9 Prozent.",
+    "Grund war erneut das neue Chip-Exportgesetz. Präsident Trump hatte es zunächst kritisiert, sagte dann aber, er werde es unterschreiben. China drohte mit Gegenmaßnahmen. Das belastete die Chipwerte.",
+    "Bei den größten SOXL-Werten fiel Marvell um 2,4 Prozent, Intel um 1,6 Prozent, Micron um 1,4 Prozent und AMD um 1,3 Prozent. Nvidia hielt sich mit plus 0,7 Prozent als einziger Top-10-Wert im Plus."
+  ],
+  "drivers": [
+    "Trump will das Chip-Exportgesetz unterschreiben",
+    "China droht mit Gegenmaßnahmen",
+    "Halbleiter-Index fällt um 0,9 Prozent, breiter Markt steigt",
+    "Verkürzter Handelstag an Heiligabend"
+  ],
+  "outlook": "Am Freitag ist die US-Börse wegen Weihnachten geschlossen, der Handel geht am Montag, 28. Dezember, weiter. Offen ist, wann Trump das Exportgesetz unterschreibt.",
+  "sources": [
+    {
+      "title": "Stock Titan: Stock Market Today, December 24, 2026 – US Stocks Close Higher on Christmas Eve",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    },
+    {
+      "title": "KuCoin News: U.S. Markets Rise on Christmas Eve, Chip Stocks Fall",
+      "url": "https://www.kucoin.com/news/flash/u-s-markets-rise-on-christmas-eve-anthropic-hits-new-high-chip-stocks-fall"
+    }
+  ]
+}

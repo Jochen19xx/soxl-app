@@ -1,33 +1,29 @@
 {
-  "trading_day": "2026-12-23",
-  "created": "2026-12-24T05:59:06Z",
-  "close": 40.05,
-  "change_pct": 4.98,
-  "headline": "Chipwerte erholen sich, USA und China verlängern Handelsfrieden",
+  "trading_day": "2026-12-24",
+  "created": "2026-12-25T05:58:52Z",
+  "close": 38.77,
+  "change_pct": -3.2,
+  "headline": "Heiligabend: Markt steigt, Chipwerte geben nach",
   "paragraphs": [
-    "SOXL hat am Mittwoch 5,0 Prozent zugelegt und schloss bei 40,05 Dollar. Damit wurde ein Teil des Einbruchs vom Vortag aufgeholt. Auch der breite Markt stieg: Der S&P 500 gewann rund 0,8 Prozent, die großen Tech-Werte rund 1,2 Prozent.",
-    "Kurz vor Börsenschluss gaben die USA und China bekannt, dass sie ihren Handelsfrieden um sechs Monate bis Juli 2027 verlängern. Chipwerte stiegen daraufhin weiter, der größte Teil des Plus kam aber schon vorher. Präsident Trump hat das neue Chip-Exportgesetz noch nicht unterschrieben und warnte, es könne einen großen Handelskrieg auslösen.",
-    "Fast alle zehn größten SOXL-Werte legten zu. Nvidia stieg um 4,4 Prozent, Broadcom um 2,8 Prozent und AMD um 2,5 Prozent. Nur Micron gab leicht um 0,4 Prozent nach. Die Inflation blieb hoch: Die PCE-Kernrate stieg im November auf 3,4 Prozent, etwas mehr als erwartet."
+    "SOXL hat am Donnerstag 3,2 Prozent verloren und schloss bei 38,77 Dollar. An Heiligabend wurde nur bis 13 Uhr New Yorker Zeit gehandelt. Der breite Markt stieg trotzdem: Der Dow legte 0,9 Prozent zu und schloss über 50.000 Punkten, der S&P 500 gewann 0,7 Prozent. Der Halbleiter-Index fiel dagegen um 0,9 Prozent.",
+    "Grund war erneut das neue Chip-Exportgesetz. Präsident Trump hatte es zunächst kritisiert, sagte dann aber, er werde es unterschreiben. China drohte mit Gegenmaßnahmen. Das belastete die Chipwerte.",
+    "Bei den größten SOXL-Werten fiel Marvell um 2,4 Prozent, Intel um 1,6 Prozent, Micron um 1,4 Prozent und AMD um 1,3 Prozent. Nvidia hielt sich mit plus 0,7 Prozent als einziger Top-10-Wert im Plus."
   ],
   "drivers": [
-    "USA und China verlängern Handelsfrieden bis Juli 2027",
-    "Trump zögert beim Chip-Exportgesetz",
-    "Nvidia mit 4,4 Prozent Plus vorn",
-    "PCE-Inflation etwas höher als erwartet"
+    "Trump will das Chip-Exportgesetz unterschreiben",
+    "China droht mit Gegenmaßnahmen",
+    "Halbleiter-Index fällt um 0,9 Prozent, breiter Markt steigt",
+    "Verkürzter Handelstag an Heiligabend"
   ],
-  "outlook": "Am Donnerstag schließt die US-Börse schon um 13 Uhr New Yorker Zeit, am Freitag bleibt sie wegen Weihnachten geschlossen.",
+  "outlook": "Am Freitag ist die US-Börse wegen Weihnachten geschlossen, der Handel geht am Montag, 28. Dezember, weiter. Offen ist, wann Trump das Exportgesetz unterschreibt.",
   "sources": [
     {
-      "title": "Stock Titan: Stock Market Today, December 23, 2026 – US and China Agree to Extend Trade Truce",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+      "title": "Stock Titan: Stock Market Today, December 24, 2026 – US Stocks Close Higher on Christmas Eve",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
     },
     {
-      "title": "Yahoo Finance: Dow, S&P 500, Nasdaq gain as tech rebounds",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-    },
-    {
-      "title": "investingLive: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
-      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas"
+      "title": "KuCoin News: U.S. Markets Rise on Christmas Eve, Chip Stocks Fall",
+      "url": "https://www.kucoin.com/news/flash/u-s-markets-rise-on-christmas-eve-anthropic-hits-new-high-chip-stocks-fall"
     }
   ]
 }
