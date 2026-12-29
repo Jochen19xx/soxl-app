@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T05:57:59+00:00",
+  "generated_utc": "2026-12-29T12:44:11+00:00",
   "trading_day": "2026-12-28",
   "soxl": {
     "symbol": "SOXL",
@@ -28,7 +28,7 @@
     {
       "symbol": "AVGO",
       "name": "BROADCOM INC",
-      "weight": 5.3,
+      "weight": 5.4,
       "close": 404.12,
       "change_pct": 1.44,
       "date": "2026-12-28"
@@ -44,7 +44,7 @@
     {
       "symbol": "MU",
       "name": "MICRON TECHNOLOGY INC",
-      "weight": 4.8,
+      "weight": 4.7,
       "close": 746.26,
       "change_pct": -1.83,
       "date": "2026-12-28"
@@ -52,7 +52,7 @@
     {
       "symbol": "INTC",
       "name": "INTEL CORP",
-      "weight": 4.2,
+      "weight": 4.3,
       "close": 58.44,
       "change_pct": 2.4,
       "date": "2026-12-28"
