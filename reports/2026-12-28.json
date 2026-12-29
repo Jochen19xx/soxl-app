@@ -1,0 +1,33 @@
+{
+  "trading_day": "2026-12-28",
+  "created": "2026-12-29T05:58:48Z",
+  "close": 39.64,
+  "change_pct": 2.24,
+  "headline": "Chipwerte drehen ins Plus, obwohl der Markt nachgibt",
+  "paragraphs": [
+    "SOXL hat am Montag 2,2 Prozent zugelegt und schloss bei 39,64 Dollar. Der Halbleiter-Index stieg um 0,8 Prozent, nachdem er am Vormittag noch deutlich im Minus lag. Der breite Markt gab leicht nach: Der S&P 500 verlor 0,2 Prozent, der Nasdaq 0,4 Prozent.",
+    "Für Unruhe sorgten ein US-Militärschlag gegen Ziele in Kuba und der Streit mit China um Chips. Das neue Exportgesetz soll Anfang Januar in Kraft treten und würde den Verkauf der modernsten Nvidia-Chips nach China verhindern. Laut Berichten erwägt China als Antwort strengere Ausfuhrregeln für seltene Erden. Die Börse reagierte darauf aber nur wenig.",
+    "Bei den größten SOXL-Werten stieg Intel um 2,4 Prozent, NXP um 1,7 Prozent und Broadcom um 1,4 Prozent. Nvidia blieb unverändert. Micron fiel um 1,8 Prozent, nachdem das US-Verteidigungsministerium den chinesischen Speicherhersteller CXMT von einer Liste chinesischer Militärfirmen gestrichen hatte."
+  ],
+  "drivers": [
+    "Halbleiter-Index dreht im Tagesverlauf ins Plus",
+    "US-Schlag gegen Kuba belastet den breiten Markt kaum",
+    "Chip-Exportgesetz soll Anfang Januar gelten",
+    "Micron schwächer, Intel und Broadcom fester"
+  ],
+  "outlook": "Am Mittwoch um 20 Uhr deutscher Zeit veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung. Am Freitag, 1. Januar, ist die Börse wegen Neujahr geschlossen.",
+  "sources": [
+    {
+      "title": "The Company Chronicle: Stocks close lower on Cuba and China curbs, but the chip index rose 0.8%",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+    },
+    {
+      "title": "Milton Berg Edge: A Strike on Cuba and a Chip Fight With China, and the Market Mostly Shrugs",
+      "url": "https://miltonbergedge.com/daily/2026-12-28"
+    },
+    {
+      "title": "Yahoo Finance: Dow, S&P 500, Nasdaq slip on chip curb concerns and US attack on Cuba",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    }
+  ]
+}
