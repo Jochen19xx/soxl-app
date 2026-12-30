@@ -1,0 +1,33 @@
+{
+  "trading_day": "2026-12-29",
+  "created": "2026-12-30T05:58:27Z",
+  "close": 37.2,
+  "change_pct": -6.16,
+  "headline": "Micron zieht Chipwerte nach unten, Zinsen steigen",
+  "paragraphs": [
+    "SOXL hat am Dienstag 6,2 Prozent verloren und schloss bei 37,20 Dollar. Der breite Markt fiel den zweiten Tag in Folge: Der S&P 500 gab 0,3 Prozent nach, der Nasdaq 0,6 Prozent. Ein großer Chip-Fonds verlor rund 1,7 Prozent.",
+    "Am stärksten fiel Micron mit 4,5 Prozent, schon der siebte Verlusttag in Folge. Ein Marktforscher erwartet, dass die Preise für Speicherchips im nächsten Quartal nur noch um 3 bis 8 Prozent steigen, nach 10 bis 15 Prozent zuvor. Außerdem hat das US-Verteidigungsministerium den chinesischen Konkurrenten CXMT von einer Liste chinesischer Militärfirmen gestrichen. Das könnte ihm US-Kunden bringen.",
+    "Auch alle anderen Top-10-Werte gaben nach, meist um 1 bis 1,6 Prozent: Intel minus 1,6 Prozent, Broadcom minus 1,5 Prozent, AMD minus 1,5 Prozent und Nvidia minus 1,2 Prozent. Dazu stiegen die Zinsen für zehnjährige US-Staatsanleihen auf über 5 Prozent, was Technologiewerte zusätzlich belastete."
+  ],
+  "drivers": [
+    "Micron fällt den siebten Tag in Folge",
+    "Langsamer steigende Preise für Speicherchips erwartet",
+    "Chinesischer Konkurrent CXMT von US-Militärliste gestrichen",
+    "Zinsen für zehnjährige US-Anleihen über 5 Prozent"
+  ],
+  "outlook": "Am Mittwoch veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung. Das Gesetz, das den Verkauf von KI-Chips nach China begrenzt, soll Ende der Woche in Kraft treten.",
+  "sources": [
+    {
+      "title": "Stock Titan: Stock Market Today, December 29, 2026 – Tech Stocks Drag the Market Lower",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+      "title": "The Motley Fool: Why Micron Stock Keeps Falling",
+      "url": "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/"
+    },
+    {
+      "title": "Yahoo Finance: Micron leads chip stocks lower, Treasury yields rise",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    }
+  ]
+}

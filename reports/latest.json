@@ -1,33 +1,33 @@
 {
-  "trading_day": "2026-12-28",
-  "created": "2026-12-29T05:58:48Z",
-  "close": 39.64,
-  "change_pct": 2.24,
-  "headline": "Chipwerte drehen ins Plus, obwohl der Markt nachgibt",
+  "trading_day": "2026-12-29",
+  "created": "2026-12-30T05:58:27Z",
+  "close": 37.2,
+  "change_pct": -6.16,
+  "headline": "Micron zieht Chipwerte nach unten, Zinsen steigen",
   "paragraphs": [
-    "SOXL hat am Montag 2,2 Prozent zugelegt und schloss bei 39,64 Dollar. Der Halbleiter-Index stieg um 0,8 Prozent, nachdem er am Vormittag noch deutlich im Minus lag. Der breite Markt gab leicht nach: Der S&P 500 verlor 0,2 Prozent, der Nasdaq 0,4 Prozent.",
-    "Für Unruhe sorgten ein US-Militärschlag gegen Ziele in Kuba und der Streit mit China um Chips. Das neue Exportgesetz soll Anfang Januar in Kraft treten und würde den Verkauf der modernsten Nvidia-Chips nach China verhindern. Laut Berichten erwägt China als Antwort strengere Ausfuhrregeln für seltene Erden. Die Börse reagierte darauf aber nur wenig.",
-    "Bei den größten SOXL-Werten stieg Intel um 2,4 Prozent, NXP um 1,7 Prozent und Broadcom um 1,4 Prozent. Nvidia blieb unverändert. Micron fiel um 1,8 Prozent, nachdem das US-Verteidigungsministerium den chinesischen Speicherhersteller CXMT von einer Liste chinesischer Militärfirmen gestrichen hatte."
+    "SOXL hat am Dienstag 6,2 Prozent verloren und schloss bei 37,20 Dollar. Der breite Markt fiel den zweiten Tag in Folge: Der S&P 500 gab 0,3 Prozent nach, der Nasdaq 0,6 Prozent. Ein großer Chip-Fonds verlor rund 1,7 Prozent.",
+    "Am stärksten fiel Micron mit 4,5 Prozent, schon der siebte Verlusttag in Folge. Ein Marktforscher erwartet, dass die Preise für Speicherchips im nächsten Quartal nur noch um 3 bis 8 Prozent steigen, nach 10 bis 15 Prozent zuvor. Außerdem hat das US-Verteidigungsministerium den chinesischen Konkurrenten CXMT von einer Liste chinesischer Militärfirmen gestrichen. Das könnte ihm US-Kunden bringen.",
+    "Auch alle anderen Top-10-Werte gaben nach, meist um 1 bis 1,6 Prozent: Intel minus 1,6 Prozent, Broadcom minus 1,5 Prozent, AMD minus 1,5 Prozent und Nvidia minus 1,2 Prozent. Dazu stiegen die Zinsen für zehnjährige US-Staatsanleihen auf über 5 Prozent, was Technologiewerte zusätzlich belastete."
   ],
   "drivers": [
-    "Halbleiter-Index dreht im Tagesverlauf ins Plus",
-    "US-Schlag gegen Kuba belastet den breiten Markt kaum",
-    "Chip-Exportgesetz soll Anfang Januar gelten",
-    "Micron schwächer, Intel und Broadcom fester"
+    "Micron fällt den siebten Tag in Folge",
+    "Langsamer steigende Preise für Speicherchips erwartet",
+    "Chinesischer Konkurrent CXMT von US-Militärliste gestrichen",
+    "Zinsen für zehnjährige US-Anleihen über 5 Prozent"
   ],
-  "outlook": "Am Mittwoch um 20 Uhr deutscher Zeit veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung. Am Freitag, 1. Januar, ist die Börse wegen Neujahr geschlossen.",
+  "outlook": "Am Mittwoch veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung. Das Gesetz, das den Verkauf von KI-Chips nach China begrenzt, soll Ende der Woche in Kraft treten.",
   "sources": [
     {
-      "title": "The Company Chronicle: Stocks close lower on Cuba and China curbs, but the chip index rose 0.8%",
-      "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+      "title": "Stock Titan: Stock Market Today, December 29, 2026 – Tech Stocks Drag the Market Lower",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
     },
     {
-      "title": "Milton Berg Edge: A Strike on Cuba and a Chip Fight With China, and the Market Mostly Shrugs",
-      "url": "https://miltonbergedge.com/daily/2026-12-28"
+      "title": "The Motley Fool: Why Micron Stock Keeps Falling",
+      "url": "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/"
     },
     {
-      "title": "Yahoo Finance: Dow, S&P 500, Nasdaq slip on chip curb concerns and US attack on Cuba",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+      "title": "Yahoo Finance: Micron leads chip stocks lower, Treasury yields rise",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
     }
   ]
 }
