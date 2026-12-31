@@ -1,33 +1,33 @@
 {
-  "trading_day": "2026-12-29",
-  "created": "2026-12-30T05:58:27Z",
-  "close": 37.2,
-  "change_pct": -6.16,
-  "headline": "Micron zieht Chipwerte nach unten, Zinsen steigen",
+  "trading_day": "2026-12-30",
+  "created": "2026-12-31T05:58:27Z",
+  "close": 35.42,
+  "change_pct": -4.78,
+  "headline": "Fed-Protokoll deutet weitere Zinserhöhungen an, Chipwerte fallen",
   "paragraphs": [
-    "SOXL hat am Dienstag 6,2 Prozent verloren und schloss bei 37,20 Dollar. Der breite Markt fiel den zweiten Tag in Folge: Der S&P 500 gab 0,3 Prozent nach, der Nasdaq 0,6 Prozent. Ein großer Chip-Fonds verlor rund 1,7 Prozent.",
-    "Am stärksten fiel Micron mit 4,5 Prozent, schon der siebte Verlusttag in Folge. Ein Marktforscher erwartet, dass die Preise für Speicherchips im nächsten Quartal nur noch um 3 bis 8 Prozent steigen, nach 10 bis 15 Prozent zuvor. Außerdem hat das US-Verteidigungsministerium den chinesischen Konkurrenten CXMT von einer Liste chinesischer Militärfirmen gestrichen. Das könnte ihm US-Kunden bringen.",
-    "Auch alle anderen Top-10-Werte gaben nach, meist um 1 bis 1,6 Prozent: Intel minus 1,6 Prozent, Broadcom minus 1,5 Prozent, AMD minus 1,5 Prozent und Nvidia minus 1,2 Prozent. Dazu stiegen die Zinsen für zehnjährige US-Staatsanleihen auf über 5 Prozent, was Technologiewerte zusätzlich belastete."
+    "SOXL hat am Mittwoch 4,8 Prozent verloren und schloss bei 35,42 Dollar. Der S&P 500 fiel um 0,8 Prozent, der dritte Verlusttag in Folge, der Dow verlor knapp 500 Punkte.",
+    "Belastet hat vor allem das Protokoll der letzten Sitzung der US-Notenbank. Fast alle Mitglieder halten weitere Zinserhöhungen für wahrscheinlich. Einige berichteten, dass Firmen wegen der höheren Zinsen manche KI-Projekte überdenken. Das weckt Sorgen, dass weniger Geld in Rechenzentren und damit in Chips fließt.",
+    "Nvidia fiel um 2,5 Prozent, auch wegen eines Berichts, dass Google 2027 etwa so viele eigene KI-Chips fertigen lassen will wie Nvidia. Alle zehn größten SOXL-Werte lagen im Minus: Micron verlor 2,0 Prozent, Texas Instruments 1,7 Prozent, Intel 1,6 Prozent und Broadcom 1,1 Prozent."
   ],
   "drivers": [
-    "Micron fällt den siebten Tag in Folge",
-    "Langsamer steigende Preise für Speicherchips erwartet",
-    "Chinesischer Konkurrent CXMT von US-Militärliste gestrichen",
-    "Zinsen für zehnjährige US-Anleihen über 5 Prozent"
+    "Fed-Protokoll: weitere Zinserhöhungen wahrscheinlich",
+    "Sorge um geringere KI-Ausgaben wegen hoher Zinsen",
+    "Google will mehr eigene KI-Chips bauen",
+    "Alle Top-10-Werte im Minus"
   ],
-  "outlook": "Am Mittwoch veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung. Das Gesetz, das den Verkauf von KI-Chips nach China begrenzt, soll Ende der Woche in Kraft treten.",
+  "outlook": "Am 1. Januar ist die Börse geschlossen; am selben Tag tritt das neue Gesetz zu Chip-Exporten nach China in Kraft. Die nächste Zinsentscheidung der US-Notenbank ist am 26. und 27. Januar.",
   "sources": [
     {
-      "title": "Stock Titan: Stock Market Today, December 29, 2026 – Tech Stocks Drag the Market Lower",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+      "title": "FX Leaders: NVIDIA Falls 2.46%, Fed Minutes Flag AI Spending Risk",
+      "url": "https://www.fxleaders.com/news/2026/12/31/top-big-tech-movers-nvidia-stock-google-ai-chips/"
     },
     {
-      "title": "The Motley Fool: Why Micron Stock Keeps Falling",
-      "url": "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/"
+      "title": "Stock Titan: Stock Market Today, December 30, 2026 – S&P 500 Falls for a Third Day",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
     },
     {
-      "title": "Yahoo Finance: Micron leads chip stocks lower, Treasury yields rise",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+      "title": "The Company Chronicle: S&P 500 falls 0.8%, Dow sheds 493 points on Fed hike signals",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
     }
   ]
 }
