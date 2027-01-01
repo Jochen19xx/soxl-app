@@ -1,33 +1,34 @@
 {
-  "trading_day": "2026-12-30",
-  "created": "2026-12-31T05:58:27Z",
-  "close": 35.42,
-  "change_pct": -4.78,
-  "headline": "Fed-Protokoll deutet weitere Zinserhöhungen an, Chipwerte fallen",
+  "trading_day": "2026-12-31",
+  "created": "2027-01-01T05:58:35Z",
+  "close": 33.7,
+  "change_pct": -4.86,
+  "headline": "Schwacher Jahresausklang: Zinsen und Ölpreis drücken Chipwerte",
   "paragraphs": [
-    "SOXL hat am Mittwoch 4,8 Prozent verloren und schloss bei 35,42 Dollar. Der S&P 500 fiel um 0,8 Prozent, der dritte Verlusttag in Folge, der Dow verlor knapp 500 Punkte.",
-    "Belastet hat vor allem das Protokoll der letzten Sitzung der US-Notenbank. Fast alle Mitglieder halten weitere Zinserhöhungen für wahrscheinlich. Einige berichteten, dass Firmen wegen der höheren Zinsen manche KI-Projekte überdenken. Das weckt Sorgen, dass weniger Geld in Rechenzentren und damit in Chips fließt.",
-    "Nvidia fiel um 2,5 Prozent, auch wegen eines Berichts, dass Google 2027 etwa so viele eigene KI-Chips fertigen lassen will wie Nvidia. Alle zehn größten SOXL-Werte lagen im Minus: Micron verlor 2,0 Prozent, Texas Instruments 1,7 Prozent, Intel 1,6 Prozent und Broadcom 1,1 Prozent."
+    "SOXL hat am letzten Handelstag des Jahres 4,9 Prozent verloren und schloss bei 33,70 Dollar. Alle großen Indizes gaben nach: Der S&P 500 fiel um 0,9 Prozent, der Nasdaq um 1,0 Prozent. Für das ganze Jahr 2026 blieb beim S&P 500 ein Plus von 6,1 Prozent, der Halbleiter-Index lag laut Berichten rund 32 Prozent im Plus.",
+    "Belastet haben steigende Zinsen: Die Rendite zehnjähriger US-Staatsanleihen stieg auf 5,21 Prozent, den höchsten Jahresendstand seit 1999. Der Markt rechnet fast sicher mit einer weiteren Zinserhöhung im Januar. Dazu sprang der Ölpreis wegen Sorgen vor neuen US-Angriffen auf den Iran um gut 7 Prozent. Am 1. Januar tritt außerdem das Gesetz gegen Chip-Exporte nach China in Kraft.",
+    "Alle zehn größten SOXL-Werte fielen. Micron verlor 2,6 Prozent, Intel 1,9 Prozent, Broadcom 1,7 Prozent und AMD 1,4 Prozent. Nvidia gab 1,3 Prozent nach und beendete das Jahr rund 28 Prozent im Minus."
   ],
   "drivers": [
-    "Fed-Protokoll: weitere Zinserhöhungen wahrscheinlich",
-    "Sorge um geringere KI-Ausgaben wegen hoher Zinsen",
-    "Google will mehr eigene KI-Chips bauen",
+    "Zehnjährige US-Rendite steigt auf 5,21 Prozent",
+    "Erwartete Zinserhöhung im Januar",
+    "Ölpreis springt wegen Nahost-Sorgen",
+    "Chip-Exportgesetz tritt am 1. Januar in Kraft",
     "Alle Top-10-Werte im Minus"
   ],
-  "outlook": "Am 1. Januar ist die Börse geschlossen; am selben Tag tritt das neue Gesetz zu Chip-Exporten nach China in Kraft. Die nächste Zinsentscheidung der US-Notenbank ist am 26. und 27. Januar.",
+  "outlook": "Am 1. Januar ist die Börse geschlossen, der Handel beginnt wieder am Montag, 4. Januar. Die nächste Zinsentscheidung der US-Notenbank ist am 26. und 27. Januar.",
   "sources": [
     {
-      "title": "FX Leaders: NVIDIA Falls 2.46%, Fed Minutes Flag AI Spending Risk",
-      "url": "https://www.fxleaders.com/news/2026/12/31/top-big-tech-movers-nvidia-stock-google-ai-chips/"
+      "title": "Stock Titan: Stock Market Today, December 31, 2026 – S&P 500 Falls for a Fourth Month in a Row",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
     },
     {
-      "title": "Stock Titan: Stock Market Today, December 30, 2026 – S&P 500 Falls for a Third Day",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+      "title": "BigGo Finance: US Stocks Close Out 2026, Nvidia Market Cap Down More Than $1.2 Trillion",
+      "url": "https://finance.biggo.com/news/94773949-ba9e-46cf-9bc5-250a6297edda"
     },
     {
-      "title": "The Company Chronicle: S&P 500 falls 0.8%, Dow sheds 493 points on Fed hike signals",
-      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"
+      "title": "The Motley Fool: Stock Market Today, Dec. 31 – Nvidia Ends 2026 Down",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
     }
   ]
 }

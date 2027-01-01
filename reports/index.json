@@ -1,5 +1,10 @@
 [
   {
+    "trading_day": "2026-12-31",
+    "headline": "Schwacher Jahresausklang: Zinsen und Ölpreis drücken Chipwerte",
+    "change_pct": -4.86
+  },
+  {
     "trading_day": "2026-12-30",
     "headline": "Fed-Protokoll deutet weitere Zinserhöhungen an, Chipwerte fallen",
     "change_pct": -4.78
